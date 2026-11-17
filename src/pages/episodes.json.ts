@@ -1,0 +1,7 @@
+import datos from '../data/episodes.json';
+
+export function GET() {
+	return new Response(JSON.stringify(datos), {
+		headers: { 'Content-Type': 'application/json; charset=utf-8' },
+	});
+}

@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "name": "Hello Kitty API",
+    "description": "API estática con personajes, capítulos y localidades del universo Hello Kitty (Sanrio). Incluye ilustraciones SVG locales para cada recurso.",
+    "version": "2.0.0",
+    "language": "es",
+    "format": "JSON:API-like"
+  },
+  "endpoints": {
+    "characters": {
+      "file": "characters.json",
+      "type": "character",
+      "total": 24
+    },
+    "episodes": {
+      "file": "episodes.json",
+      "type": "episode",
+      "total": 30
+    },
+    "locations": {
+      "file": "locations.json",
+      "type": "location",
+      "total": 20
+    }
+  },
+  "images": {
+    "basePath": "/images",
+    "characters": "/images/characters",
+    "episodes": "/images/episodes",
+    "locations": "/images/locations",
+    "format": "image/svg+xml"
+  }
+}

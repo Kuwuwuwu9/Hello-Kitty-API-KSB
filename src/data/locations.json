@@ -1,0 +1,746 @@
+{
+  "meta": {
+    "resource": "locations",
+    "version": "2.0.0",
+    "total": 20
+  },
+  "data": [
+    {
+      "id": 1,
+      "type": "location",
+      "attributes": {
+        "name": "Casa de Hello Kitty",
+        "city": "Suburbio de Londres",
+        "country": "Inglaterra",
+        "category": "residencia",
+        "description": "Casa de la familia White donde viven Kitty y Mimmy con sus padres. Tiene un jardín, una cocina amplia y el cuarto de Kitty lleno de juguetes."
+      },
+      "image": {
+        "url": "/images/locations/casa-de-hello-kitty.svg",
+        "alt": "Ilustración de Casa de Hello Kitty",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          17,
+          19
+        ],
+        "episodes": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      "links": {
+        "self": "/locations/1"
+      }
+    },
+    {
+      "id": 2,
+      "type": "location",
+      "attributes": {
+        "name": "Escuela de Hello Kitty",
+        "city": "Suburbio de Londres",
+        "country": "Inglaterra",
+        "category": "educativo",
+        "description": "Escuela a la que asisten Kitty, Mimmy y sus amigos. Aquí ocurren concursos, clases de arte y reuniones escolares."
+      },
+      "image": {
+        "url": "/images/locations/escuela-de-hello-kitty.svg",
+        "alt": "Ilustración de Escuela de Hello Kitty",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          11,
+          22,
+          23,
+          24
+        ],
+        "episodes": [
+          3,
+          4,
+          5,
+          17,
+          29
+        ]
+      },
+      "links": {
+        "self": "/locations/2"
+      }
+    },
+    {
+      "id": 3,
+      "type": "location",
+      "attributes": {
+        "name": "Parque de Sanrio Town",
+        "city": "Sanrio Town",
+        "country": "Japón",
+        "category": "parque",
+        "description": "Gran parque con árboles, lagos y áreas de juego. Es el punto de encuentro favorito para paseos y picnics."
+      },
+      "image": {
+        "url": "/images/locations/parque-de-sanrio-town.svg",
+        "alt": "Ilustración de Parque de Sanrio Town",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          19,
+          21,
+          24
+        ],
+        "episodes": [
+          2,
+          6,
+          10,
+          13,
+          14,
+          19
+        ]
+      },
+      "links": {
+        "self": "/locations/3"
+      }
+    },
+    {
+      "id": 4,
+      "type": "location",
+      "attributes": {
+        "name": "Biblioteca de Londres",
+        "city": "Londres",
+        "country": "Inglaterra",
+        "category": "cultural",
+        "description": "Biblioteca silenciosa y llena de libros donde Mimmy pasa horas leyendo y Kitty busca inspiración para dibujar."
+      },
+      "image": {
+        "url": "/images/locations/biblioteca-de-londres.svg",
+        "alt": "Ilustración de Biblioteca de Londres",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          3,
+          6,
+          9
+        ],
+        "episodes": [
+          4
+        ]
+      },
+      "links": {
+        "self": "/locations/4"
+      }
+    },
+    {
+      "id": 5,
+      "type": "location",
+      "attributes": {
+        "name": "Centro de Sanrio Town",
+        "city": "Sanrio Town",
+        "country": "Japón",
+        "category": "urbano",
+        "description": "Zona comercial y de reuniones del pueblo, con tiendas, plazas y el camino hacia el café de Cinnamon."
+      },
+      "image": {
+        "url": "/images/locations/centro-de-sanrio-town.svg",
+        "alt": "Ilustración de Centro de Sanrio Town",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          19,
+          23,
+          24
+        ],
+        "episodes": [
+          6,
+          12,
+          27,
+          30
+        ]
+      },
+      "links": {
+        "self": "/locations/5"
+      }
+    },
+    {
+      "id": 6,
+      "type": "location",
+      "attributes": {
+        "name": "Bosque de Mariland",
+        "city": "Mariland",
+        "country": "Japón",
+        "category": "natural",
+        "description": "Bosque de fresas y flores donde vive My Melody. Es hogar de muchos animales y escenario de misterios y aventuras."
+      },
+      "image": {
+        "url": "/images/locations/bosque-de-mariland.svg",
+        "alt": "Ilustración de Bosque de Mariland",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          4,
+          5,
+          8,
+          12
+        ],
+        "episodes": [
+          11,
+          13
+        ]
+      },
+      "links": {
+        "self": "/locations/6"
+      }
+    },
+    {
+      "id": 7,
+      "type": "location",
+      "attributes": {
+        "name": "Casa de My Melody",
+        "city": "Mariland",
+        "country": "Japón",
+        "category": "residencia",
+        "description": "Pequeña casa con forma de seta escondida en el bosque. My Melody la comparte con sus amigos del bosque."
+      },
+      "image": {
+        "url": "/images/locations/casa-de-my-melody.svg",
+        "alt": "Ilustración de Casa de My Melody",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          4,
+          5,
+          21
+        ],
+        "episodes": [
+          11,
+          24
+        ]
+      },
+      "links": {
+        "self": "/locations/7"
+      }
+    },
+    {
+      "id": 8,
+      "type": "location",
+      "attributes": {
+        "name": "Estanque Don Don",
+        "city": "Don Don Pond",
+        "country": "Japón",
+        "category": "natural",
+        "description": "Estanque rodeado de nenúfares donde vive Keroppi. Es un lugar tranquilo ideal para inventar y explorar."
+      },
+      "image": {
+        "url": "/images/locations/estanque-don-don.svg",
+        "alt": "Ilustración de Estanque Don Don",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          9,
+          11,
+          15
+        ],
+        "episodes": [
+          23
+        ]
+      },
+      "links": {
+        "self": "/locations/8"
+      }
+    },
+    {
+      "id": 9,
+      "type": "location",
+      "attributes": {
+        "name": "Café Cinnamon",
+        "city": "Sanrio Town",
+        "country": "Japón",
+        "category": "comercial",
+        "description": "Café acogedor donde Cinnamoroll trabaja de camarero. Se sirven pasteles, café y el famoso pudín de Pompompurin."
+      },
+      "image": {
+        "url": "/images/locations/cafe-cinnamon.svg",
+        "alt": "Ilustración de Café Cinnamon",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          18,
+          19,
+          20
+        ],
+        "episodes": [
+          7,
+          8,
+          14,
+          21,
+          26,
+          30
+        ]
+      },
+      "links": {
+        "self": "/locations/9"
+      }
+    },
+    {
+      "id": 10,
+      "type": "location",
+      "attributes": {
+        "name": "Samland",
+        "city": "Polo Sur",
+        "country": "Antártida",
+        "category": "residencia",
+        "description": "Residencia helada de Tuxedosam. Cuenta con una casa elegante y un salón de té donde recibe a sus invitados."
+      },
+      "image": {
+        "url": "/images/locations/samland.svg",
+        "alt": "Ilustración de Samland",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          3,
+          4,
+          6,
+          7,
+          9,
+          10
+        ],
+        "episodes": [
+          20,
+          22
+        ]
+      },
+      "links": {
+        "self": "/locations/10"
+      }
+    },
+    {
+      "id": 11,
+      "type": "location",
+      "attributes": {
+        "name": "Sanrio Puroland",
+        "city": "Tama, Tokio",
+        "country": "Japón",
+        "category": "entretenimiento",
+        "description": "Parque temático cubierto dedicado a los personajes Sanrio. Tiene atracciones, desfiles y un teatro de musicales."
+      },
+      "image": {
+        "url": "/images/locations/sanrio-puroland.svg",
+        "alt": "Ilustración de Sanrio Puroland",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          22,
+          23
+        ],
+        "episodes": [
+          15,
+          17,
+          18
+        ]
+      },
+      "links": {
+        "self": "/locations/11"
+      }
+    },
+    {
+      "id": 12,
+      "type": "location",
+      "attributes": {
+        "name": "Jardín de las Fresas",
+        "city": "Mariland",
+        "country": "Japón",
+        "category": "natural",
+        "description": "Campo de fresas gigantes cultivado por My Melody. Cada primavera se celebra allí la fiesta de la cosecha."
+      },
+      "image": {
+        "url": "/images/locations/jardin-de-las-fresas.svg",
+        "alt": "Ilustración de Jardín de las Fresas",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          4,
+          5,
+          17,
+          21
+        ],
+        "episodes": [
+          9,
+          11,
+          24
+        ]
+      },
+      "links": {
+        "self": "/locations/12"
+      }
+    },
+    {
+      "id": 13,
+      "type": "location",
+      "attributes": {
+        "name": "Tienda de Regalos Sanrio",
+        "city": "Sanrio Town",
+        "country": "Japón",
+        "category": "comercial",
+        "description": "Tienda llena de peluches, papelería y souvenirs. Kitty suele buscar aquí regalos para sus amigos."
+      },
+      "image": {
+        "url": "/images/locations/tienda-de-regalos-sanrio.svg",
+        "alt": "Ilustración de Tienda de Regalos Sanrio",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          3,
+          23
+        ],
+        "episodes": [
+          27
+        ]
+      },
+      "links": {
+        "self": "/locations/13"
+      }
+    },
+    {
+      "id": 14,
+      "type": "location",
+      "attributes": {
+        "name": "Museo Hello Kitty",
+        "city": "Suburbio de Londres",
+        "country": "Inglaterra",
+        "category": "cultural",
+        "description": "Museo pequeño donde se exhiben fotografías, dibujos y recuerdos de la historia de Hello Kitty y su familia."
+      },
+      "image": {
+        "url": "/images/locations/museo-hello-kitty.svg",
+        "alt": "Ilustración de Museo Hello Kitty",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          11,
+          22,
+          23
+        ],
+        "episodes": [
+          27,
+          29
+        ]
+      },
+      "links": {
+        "self": "/locations/14"
+      }
+    },
+    {
+      "id": 15,
+      "type": "location",
+      "attributes": {
+        "name": "Plaza del Pueblo",
+        "city": "Sanrio Town",
+        "country": "Japón",
+        "category": "urbano",
+        "description": "Corazón de Sanrio Town: una plaza con fuente, bancos y escenario para conciertos y celebraciones."
+      },
+      "image": {
+        "url": "/images/locations/plaza-del-pueblo.svg",
+        "alt": "Ilustración de Plaza del Pueblo",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          4,
+          5,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24
+        ],
+        "episodes": [
+          13,
+          16,
+          26,
+          30
+        ]
+      },
+      "links": {
+        "self": "/locations/15"
+      }
+    },
+    {
+      "id": 16,
+      "type": "location",
+      "attributes": {
+        "name": "Gimnasio Escolar",
+        "city": "Sanrio Town",
+        "country": "Japón",
+        "category": "deportivo",
+        "description": "Gimnasio donde los amigos practican baloncesto, carreras y juegos de equipo."
+      },
+      "image": {
+        "url": "/images/locations/gimnasio-escolar.svg",
+        "alt": "Ilustración de Gimnasio Escolar",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          3,
+          8,
+          9,
+          12,
+          21,
+          22
+        ],
+        "episodes": [
+          19
+        ]
+      },
+      "links": {
+        "self": "/locations/16"
+      }
+    },
+    {
+      "id": 17,
+      "type": "location",
+      "attributes": {
+        "name": "Casa de Pompompurin",
+        "city": "Sanrio Town",
+        "country": "Japón",
+        "category": "residencia",
+        "description": "Casita acogedora con cojines pudín y una gran almohada para la siesta."
+      },
+      "image": {
+        "url": "/images/locations/casa-de-pompompurin.svg",
+        "alt": "Ilustración de Casa de Pompompurin",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          6
+        ],
+        "episodes": []
+      },
+      "links": {
+        "self": "/locations/17"
+      }
+    },
+    {
+      "id": 18,
+      "type": "location",
+      "attributes": {
+        "name": "Laboratorio de Chococat",
+        "city": "Sanrio Town",
+        "country": "Japón",
+        "category": "tecnológico",
+        "description": "Taller repleto de engranajes, pantallas y prototipos donde Chococat construye sus inventos."
+      },
+      "image": {
+        "url": "/images/locations/laboratorio-de-chococat.svg",
+        "alt": "Ilustración de Laboratorio de Chococat",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          3,
+          7,
+          10,
+          11
+        ],
+        "episodes": [
+          12
+        ]
+      },
+      "links": {
+        "self": "/locations/18"
+      }
+    },
+    {
+      "id": 19,
+      "type": "location",
+      "attributes": {
+        "name": "Colina de las Nubes",
+        "city": "Mundo Celestial",
+        "country": "Japón",
+        "category": "fantástico",
+        "description": "Lugar mágico rodeado de nubes donde viven Kiki y Lala, los Gemelos Estrella."
+      },
+      "image": {
+        "url": "/images/locations/colina-de-las-nubes.svg",
+        "alt": "Ilustración de Colina de las Nubes",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          3,
+          7,
+          10,
+          13,
+          14,
+          15
+        ],
+        "episodes": [
+          10,
+          15,
+          28
+        ]
+      },
+      "links": {
+        "self": "/locations/19"
+      }
+    },
+    {
+      "id": 20,
+      "type": "location",
+      "attributes": {
+        "name": "Acuario de Hangyodon",
+        "city": "Sanrio Town",
+        "country": "Japón",
+        "category": "entretenimiento",
+        "description": "Acuario submarino donde Hangyodon hace reír a los visitantes con sus shows de burbujas."
+      },
+      "image": {
+        "url": "/images/locations/acuario-de-hangyodon.svg",
+        "alt": "Ilustración de Acuario de Hangyodon",
+        "width": 1200,
+        "height": 675
+      },
+      "relationships": {
+        "characters": [
+          1,
+          12,
+          15,
+          16,
+          20,
+          24
+        ],
+        "episodes": [
+          16,
+          25
+        ]
+      },
+      "links": {
+        "self": "/locations/20"
+      }
+    }
+  ]
+}

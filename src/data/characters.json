@@ -1,0 +1,1226 @@
+{
+  "meta": {
+    "resource": "characters",
+    "version": "2.0.0",
+    "total": 24
+  },
+  "data": [
+    {
+      "id": 1,
+      "type": "character",
+      "attributes": {
+        "name": "Hello Kitty",
+        "fullName": "Kitty White",
+        "species": "gata antropomórfica",
+        "gender": "femenino",
+        "birthday": "1974-11-01",
+        "birthplace": "Suburbio de Londres, Inglaterra",
+        "occupation": "estudiante",
+        "signature": "moño rojo en la oreja izquierda",
+        "description": "Personaje principal de Sanrio. Es una niña alegre y amable que vive con su familia en las afueras de Londres. Le encanta hornear galletas, coleccionar cosas lindas y pasar tiempo con sus amigos.",
+        "colors": {
+          "primary": "#ff6b8a",
+          "secondary": "#c2185b"
+        }
+      },
+      "image": {
+        "url": "/images/characters/hello-kitty.webp",
+        "alt": "Retrato ilustrado de Hello Kitty",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [
+          2,
+          17
+        ],
+        "friends": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "locations": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          19
+        ],
+        "episodes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
+      },
+      "links": {
+        "self": "/characters/1"
+      }
+    },
+    {
+      "id": 2,
+      "type": "character",
+      "attributes": {
+        "name": "Mimmy White",
+        "fullName": "Mimmy White",
+        "species": "gata antropomórfica",
+        "gender": "femenino",
+        "birthday": "1974-11-01",
+        "birthplace": "Suburbio de Londres, Inglaterra",
+        "occupation": "estudiante",
+        "signature": "moño amarillo en la oreja derecha",
+        "description": "Hermana gemela de Hello Kitty. Es más tímida y reservada, disfruta leyendo y dibujando. Siempre acompaña a Kitty en sus aventuras.",
+        "colors": {
+          "primary": "#ffd166",
+          "secondary": "#b8860b"
+        }
+      },
+      "image": {
+        "url": "/images/characters/mimmy-white.webp",
+        "alt": "Retrato ilustrado de Mimmy White",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [
+          1,
+          17
+        ],
+        "friends": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "locations": [
+          1,
+          2,
+          4,
+          11,
+          14
+        ],
+        "episodes": [
+          1,
+          3,
+          5,
+          7,
+          11,
+          14,
+          17,
+          27,
+          29
+        ]
+      },
+      "links": {
+        "self": "/characters/2"
+      }
+    },
+    {
+      "id": 3,
+      "type": "character",
+      "attributes": {
+        "name": "Dear Daniel",
+        "fullName": "Daniel Star",
+        "species": "gato antropomórfico",
+        "gender": "masculino",
+        "birthday": "1975-05-03",
+        "birthplace": "Londres, Inglaterra",
+        "occupation": "estudiante",
+        "signature": "cabello rubio y chaqueta azul",
+        "description": "Mejor amigo y pretendiente de Hello Kitty. Es un gato curioso y aventurero al que le encanta explorar y cantar.",
+        "colors": {
+          "primary": "#5c9dff",
+          "secondary": "#1e4fa3"
+        }
+      },
+      "image": {
+        "url": "/images/characters/dear-daniel.webp",
+        "alt": "Retrato ilustrado de Dear Daniel",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          2,
+          8,
+          10
+        ],
+        "locations": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          16
+        ],
+        "episodes": [
+          2,
+          4,
+          6,
+          10,
+          12,
+          17,
+          20,
+          27
+        ]
+      },
+      "links": {
+        "self": "/characters/3"
+      }
+    },
+    {
+      "id": 4,
+      "type": "character",
+      "attributes": {
+        "name": "My Melody",
+        "fullName": "My Melody",
+        "species": "coneja antropomórfica",
+        "gender": "femenino",
+        "birthday": "1975-01-18",
+        "birthplace": "Mariland",
+        "occupation": "guardabosques",
+        "signature": "capucha rosa con orejas de conejo",
+        "description": "Amiga de Hello Kitty. Vive en el bosque de Mariland y es dulce, optimista y protectora de los animales.",
+        "colors": {
+          "primary": "#ff9ec4",
+          "secondary": "#d6336c"
+        }
+      },
+      "image": {
+        "url": "/images/characters/my-melody.webp",
+        "alt": "Retrato ilustrado de My Melody",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "locations": [
+          6,
+          7,
+          12,
+          15
+        ],
+        "episodes": [
+          3,
+          9,
+          11,
+          13,
+          22,
+          24,
+          29
+        ]
+      },
+      "links": {
+        "self": "/characters/4"
+      }
+    },
+    {
+      "id": 5,
+      "type": "character",
+      "attributes": {
+        "name": "Kuromi",
+        "fullName": "Kuromi",
+        "species": "coneja antropomórfica",
+        "gender": "femenino",
+        "birthday": "1975-10-31",
+        "birthplace": "Mariland",
+        "occupation": "líder de Kuromi's 5",
+        "signature": "cofia negra con orejas y calavera rosa",
+        "description": "Rival traviesa de My Melody. Aunque aparenta ser rebelde, en el fondo es sensible y secretamente le encantan las cosas lindas.",
+        "colors": {
+          "primary": "#9b6bd6",
+          "secondary": "#3d2352"
+        }
+      },
+      "image": {
+        "url": "/images/characters/kuromi.webp",
+        "alt": "Retrato ilustrado de Kuromi",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          6,
+          12
+        ],
+        "locations": [
+          6,
+          11,
+          15
+        ],
+        "episodes": [
+          11,
+          13,
+          18,
+          24,
+          30
+        ]
+      },
+      "links": {
+        "self": "/characters/5"
+      }
+    },
+    {
+      "id": 6,
+      "type": "character",
+      "attributes": {
+        "name": "Pompompurin",
+        "fullName": "Pom Pom Purin",
+        "species": "perro antropomórfico",
+        "gender": "masculino",
+        "birthday": "1996-04-16",
+        "birthplace": "Sanrio Town",
+        "occupation": "estudiante",
+        "signature": "gorra de marinero marrón",
+        "description": "Perrito dorado de carácter tranquilo y amable. Le encanta el pudín, dormir la siesta y pasear con sus amigos.",
+        "colors": {
+          "primary": "#f4c47a",
+          "secondary": "#9b6b2f"
+        }
+      },
+      "image": {
+        "url": "/images/characters/pompompurin.webp",
+        "alt": "Retrato ilustrado de Pompompurin",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "locations": [
+          3,
+          5,
+          9,
+          17
+        ],
+        "episodes": [
+          1,
+          4,
+          7,
+          8,
+          14,
+          22,
+          29
+        ]
+      },
+      "links": {
+        "self": "/characters/6"
+      }
+    },
+    {
+      "id": 7,
+      "type": "character",
+      "attributes": {
+        "name": "Cinnamoroll",
+        "fullName": "Cinnamoroll",
+        "species": "perro antropomórfico",
+        "gender": "masculino",
+        "birthday": "2002-03-15",
+        "birthplace": "Café Cinnamon, Sanrio Town",
+        "occupation": "camarero y repartidor",
+        "signature": "orejas largas que le permiten volar",
+        "description": "Cachorro blanco y esponjoso que vuela moviendo sus grandes orejas. Trabaja en el café del señor Mocha y es muy servicial.",
+        "colors": {
+          "primary": "#a8d8f0",
+          "secondary": "#5b8fb9"
+        }
+      },
+      "image": {
+        "url": "/images/characters/cinnamoroll.webp",
+        "alt": "Retrato ilustrado de Cinnamoroll",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          4,
+          6,
+          8,
+          18,
+          19,
+          20
+        ],
+        "locations": [
+          5,
+          9,
+          11,
+          19
+        ],
+        "episodes": [
+          2,
+          12,
+          20,
+          21,
+          26
+        ]
+      },
+      "links": {
+        "self": "/characters/7"
+      }
+    },
+    {
+      "id": 8,
+      "type": "character",
+      "attributes": {
+        "name": "Pochacco",
+        "fullName": "Pochacco",
+        "species": "perro antropomórfico",
+        "gender": "masculino",
+        "birthday": "1989-03-03",
+        "birthplace": "Sanrio Town",
+        "occupation": "deportista",
+        "signature": "orejas caídas y pelaje blanco con manchas negras",
+        "description": "Perrito enérgico al que le gustan los deportes, correr y comer helado de plátano. Siempre está dispuesto a ayudar.",
+        "colors": {
+          "primary": "#8fd6a8",
+          "secondary": "#2f7d4f"
+        }
+      },
+      "image": {
+        "url": "/images/characters/pochacco.webp",
+        "alt": "Retrato ilustrado de Pochacco",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          3,
+          7,
+          10
+        ],
+        "locations": [
+          3,
+          5,
+          9,
+          16
+        ],
+        "episodes": [
+          3,
+          6,
+          13,
+          14,
+          19
+        ]
+      },
+      "links": {
+        "self": "/characters/8"
+      }
+    },
+    {
+      "id": 9,
+      "type": "character",
+      "attributes": {
+        "name": "Keroppi",
+        "fullName": "Keroppi Hasunoue",
+        "species": "rana antropomórfica",
+        "gender": "masculino",
+        "birthday": "1988-07-10",
+        "birthplace": "Don Don Pond",
+        "occupation": "estudiante e inventor",
+        "signature": "ojos grandes y voz cantarina",
+        "description": "Rana verde optimista que vive cerca del estanque Don Don. Es un inventor y aventurero incansable.",
+        "colors": {
+          "primary": "#7ed957",
+          "secondary": "#2f8f2f"
+        }
+      },
+      "image": {
+        "url": "/images/characters/keroppi.webp",
+        "alt": "Retrato ilustrado de Keroppi",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          10,
+          11
+        ],
+        "locations": [
+          5,
+          8,
+          16
+        ],
+        "episodes": [
+          4,
+          19,
+          20,
+          23
+        ]
+      },
+      "links": {
+        "self": "/characters/9"
+      }
+    },
+    {
+      "id": 10,
+      "type": "character",
+      "attributes": {
+        "name": "Tuxedosam",
+        "fullName": "Tuxedosam",
+        "species": "pingüino antropomórfico",
+        "gender": "masculino",
+        "birthday": "1979-11-03",
+        "birthplace": "Samland, Polo Sur",
+        "occupation": "mayordomo",
+        "signature": "corbatín rojo y esmoquin",
+        "description": "Pingüino elegante y educado. Es un excelente anfitrión al que le encanta recolectar objetos lindos y servir el té.",
+        "colors": {
+          "primary": "#7d8fa8",
+          "secondary": "#263445"
+        }
+      },
+      "image": {
+        "url": "/images/characters/tuxedosam.webp",
+        "alt": "Retrato ilustrado de Tuxedosam",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          3,
+          8,
+          9
+        ],
+        "locations": [
+          5,
+          10,
+          19
+        ],
+        "episodes": [
+          2,
+          6,
+          12,
+          20,
+          22,
+          28
+        ]
+      },
+      "links": {
+        "self": "/characters/10"
+      }
+    },
+    {
+      "id": 11,
+      "type": "character",
+      "attributes": {
+        "name": "Chococat",
+        "fullName": "Chococat",
+        "species": "gato antropomórfico",
+        "gender": "masculino",
+        "birthday": "1996-05-10",
+        "birthplace": "Sanrio Town",
+        "occupation": "inventor",
+        "signature": "bigotes sensores y pelaje negro",
+        "description": "Gato curioso y aficionado a la tecnología. Sus bigotes funcionan como antenas y siempre está construyendo artefactos nuevos.",
+        "colors": {
+          "primary": "#b58c6b",
+          "secondary": "#4a3020"
+        }
+      },
+      "image": {
+        "url": "/images/characters/chococat.webp",
+        "alt": "Retrato ilustrado de Chococat",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          9,
+          12
+        ],
+        "locations": [
+          5,
+          9,
+          18
+        ],
+        "episodes": [
+          12,
+          23,
+          29,
+          30
+        ]
+      },
+      "links": {
+        "self": "/characters/11"
+      }
+    },
+    {
+      "id": 12,
+      "type": "character",
+      "attributes": {
+        "name": "Badtz-Maru",
+        "fullName": "Badtz-Maru",
+        "species": "pingüino antropomórfico",
+        "gender": "masculino",
+        "birthday": "1993-04-01",
+        "birthplace": "Sanrio Town",
+        "occupation": "estudiante",
+        "signature": "cresta de pelo y cejas gruesas",
+        "description": "Pingüino travieso y de actitud rebelde. Le gustan los videojuegos, el baloncesto y hacer bromas a sus amigos.",
+        "colors": {
+          "primary": "#6c8cff",
+          "secondary": "#1d2b64"
+        }
+      },
+      "image": {
+        "url": "/images/characters/badtz-maru.webp",
+        "alt": "Retrato ilustrado de Badtz-Maru",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          5,
+          11
+        ],
+        "locations": [
+          3,
+          5,
+          15,
+          16
+        ],
+        "episodes": [
+          13,
+          18,
+          19,
+          25,
+          30
+        ]
+      },
+      "links": {
+        "self": "/characters/12"
+      }
+    },
+    {
+      "id": 13,
+      "type": "character",
+      "attributes": {
+        "name": "Kiki",
+        "fullName": "Kiki / Little Twin Stars",
+        "species": "estrella antropomórfica",
+        "gender": "masculino",
+        "birthday": "1975-12-24",
+        "birthplace": "Colina de las Nubes",
+        "occupation": "mensajero celestial",
+        "signature": "cabello azul y estrella en la frente",
+        "description": "Uno de los Gemelos Estrella. Viaja en una nube con su hermana Lala y reparte sueños por todo el mundo.",
+        "colors": {
+          "primary": "#7fc8f8",
+          "secondary": "#2b6fb0"
+        }
+      },
+      "image": {
+        "url": "/images/characters/kiki.webp",
+        "alt": "Retrato ilustrado de Kiki",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [
+          14
+        ],
+        "friends": [
+          1,
+          14,
+          15
+        ],
+        "locations": [
+          19,
+          11
+        ],
+        "episodes": [
+          10,
+          15,
+          28,
+          30
+        ]
+      },
+      "links": {
+        "self": "/characters/13"
+      }
+    },
+    {
+      "id": 14,
+      "type": "character",
+      "attributes": {
+        "name": "Lala",
+        "fullName": "Lala / Little Twin Stars",
+        "species": "estrella antropomórfica",
+        "gender": "femenino",
+        "birthday": "1975-12-24",
+        "birthplace": "Colina de las Nubes",
+        "occupation": "mensajera celestial",
+        "signature": "cabello rosa y cola de cometa",
+        "description": "Hermana de Kiki y la otra mitad de los Gemelos Estrella. Es dulce, soñadora y adora dibujar en el cielo.",
+        "colors": {
+          "primary": "#ffb3d1",
+          "secondary": "#c94f8a"
+        }
+      },
+      "image": {
+        "url": "/images/characters/lala.webp",
+        "alt": "Retrato ilustrado de Lala",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [
+          13
+        ],
+        "friends": [
+          1,
+          13,
+          15
+        ],
+        "locations": [
+          19,
+          11
+        ],
+        "episodes": [
+          10,
+          15,
+          28,
+          30
+        ]
+      },
+      "links": {
+        "self": "/characters/14"
+      }
+    },
+    {
+      "id": 15,
+      "type": "character",
+      "attributes": {
+        "name": "Pekkle",
+        "fullName": "Ahiru no Pekkle",
+        "species": "pato antropomórfico",
+        "gender": "masculino",
+        "birthday": "1989-02-06",
+        "birthplace": "Lago de Pekkle",
+        "occupation": "cantante",
+        "signature": "pelaje blanco y pico naranja",
+        "description": "Pato alegre y talentoso que siempre está de buen humor. Le encanta cantar y bailar con sus amigos.",
+        "colors": {
+          "primary": "#ffe08a",
+          "secondary": "#d99b22"
+        }
+      },
+      "image": {
+        "url": "/images/characters/pekkle.webp",
+        "alt": "Retrato ilustrado de Pekkle",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          13,
+          14
+        ],
+        "locations": [
+          8,
+          11,
+          15
+        ],
+        "episodes": [
+          15,
+          16,
+          23
+        ]
+      },
+      "links": {
+        "self": "/characters/15"
+      }
+    },
+    {
+      "id": 16,
+      "type": "character",
+      "attributes": {
+        "name": "Hangyodon",
+        "fullName": "Hangyodon",
+        "species": "pez antropomórfico",
+        "gender": "masculino",
+        "birthday": "1985-06-17",
+        "birthplace": "Océano Sanrio",
+        "occupation": "comediante",
+        "signature": "aleta roja y dientes grandes",
+        "description": "Pez bromista que vive bajo el mar. Es un gran humorista, aunque sus intentos de ligar suelen terminar en risas.",
+        "colors": {
+          "primary": "#63c7e8",
+          "secondary": "#1f6d94"
+        }
+      },
+      "image": {
+        "url": "/images/characters/hangyodon.webp",
+        "alt": "Retrato ilustrado de Hangyodon",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          12
+        ],
+        "locations": [
+          20,
+          11
+        ],
+        "episodes": [
+          18,
+          25
+        ]
+      },
+      "links": {
+        "self": "/characters/16"
+      }
+    },
+    {
+      "id": 17,
+      "type": "character",
+      "attributes": {
+        "name": "Charmmy Kitty",
+        "fullName": "Charmmy Kitty",
+        "species": "gata antropomórfica",
+        "gender": "femenino",
+        "birthday": "2004-06-06",
+        "birthplace": "Casa de Hello Kitty",
+        "occupation": "mascota de la familia White",
+        "signature": "moño rosa con diamante y collar",
+        "description": "La querida mascota de Hello Kitty. Es una gata blanca y mimosa que duerme en una cuna acolchada y adora las joyas.",
+        "colors": {
+          "primary": "#f3b6d8",
+          "secondary": "#b8457c"
+        }
+      },
+      "image": {
+        "url": "/images/characters/charmmy-kitty.webp",
+        "alt": "Retrato ilustrado de Charmmy Kitty",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [
+          1,
+          2
+        ],
+        "friends": [
+          4,
+          6
+        ],
+        "locations": [
+          1,
+          11
+        ],
+        "episodes": [
+          9
+        ]
+      },
+      "links": {
+        "self": "/characters/17"
+      }
+    },
+    {
+      "id": 18,
+      "type": "character",
+      "attributes": {
+        "name": "Mocha",
+        "fullName": "Mr. Mocha",
+        "species": "perro antropomórfico",
+        "gender": "masculino",
+        "birthday": "2002-03-15",
+        "birthplace": "Sanrio Town",
+        "occupation": "gerente del Café Cinnamon",
+        "signature": "pelaje marrón y delantal",
+        "description": "Dueño del Café Cinnamon y mentor de Cinnamoroll. Es amable, trabajador y prepara los mejores pasteles del pueblo.",
+        "colors": {
+          "primary": "#c99a6a",
+          "secondary": "#6b4423"
+        }
+      },
+      "image": {
+        "url": "/images/characters/mocha.webp",
+        "alt": "Retrato ilustrado de Mocha",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          7,
+          19,
+          20
+        ],
+        "locations": [
+          9,
+          11
+        ],
+        "episodes": [
+          8,
+          21,
+          26
+        ]
+      },
+      "links": {
+        "self": "/characters/18"
+      }
+    },
+    {
+      "id": 19,
+      "type": "character",
+      "attributes": {
+        "name": "Chiffon",
+        "fullName": "Chiffon",
+        "species": "perra antropomórfica",
+        "gender": "femenino",
+        "birthday": "2002-08-07",
+        "birthplace": "Sanrio Town",
+        "occupation": "panadera",
+        "signature": "pelaje rosa y lazo blanco",
+        "description": "Amiga de Cinnamoroll y experta en repostería. Siempre lleva una cesta de galletas recién horneadas.",
+        "colors": {
+          "primary": "#ffc2d1",
+          "secondary": "#c4577a"
+        }
+      },
+      "image": {
+        "url": "/images/characters/chiffon.webp",
+        "alt": "Retrato ilustrado de Chiffon",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          7,
+          18,
+          20
+        ],
+        "locations": [
+          9,
+          5
+        ],
+        "episodes": [
+          7,
+          8,
+          14,
+          21,
+          26
+        ]
+      },
+      "links": {
+        "self": "/characters/19"
+      }
+    },
+    {
+      "id": 20,
+      "type": "character",
+      "attributes": {
+        "name": "Espresso",
+        "fullName": "Espresso",
+        "species": "perro antropomórfico",
+        "gender": "masculino",
+        "birthday": "2002-01-11",
+        "birthplace": "Sanrio Town",
+        "occupation": "músico",
+        "signature": "pelaje negro y guitarra",
+        "description": "Amigo mayor de Cinnamoroll. Es un músico relajado que toca la guitarra en la plaza del pueblo.",
+        "colors": {
+          "primary": "#8d99ae",
+          "secondary": "#2b2d42"
+        }
+      },
+      "image": {
+        "url": "/images/characters/espresso.webp",
+        "alt": "Retrato ilustrado de Espresso",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          7,
+          18,
+          19
+        ],
+        "locations": [
+          9,
+          15
+        ],
+        "episodes": [
+          16,
+          21,
+          25,
+          26
+        ]
+      },
+      "links": {
+        "self": "/characters/20"
+      }
+    },
+    {
+      "id": 21,
+      "type": "character",
+      "attributes": {
+        "name": "Corocorokuririn",
+        "fullName": "Corocorokuririn",
+        "species": "hámster antropomórfico",
+        "gender": "masculino",
+        "birthday": "1993-07-14",
+        "birthplace": "Sanrio Town",
+        "occupation": "explorador",
+        "signature": "mejillas redondas y mochila",
+        "description": "Pequeño hámster curioso al que le encanta rodar cuesta abajo y descubrir nuevos lugares.",
+        "colors": {
+          "primary": "#f2c185",
+          "secondary": "#a96c31"
+        }
+      },
+      "image": {
+        "url": "/images/characters/corocorokuririn.webp",
+        "alt": "Retrato ilustrado de Corocorokuririn",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          6
+        ],
+        "locations": [
+          3,
+          12,
+          15
+        ],
+        "episodes": [
+          19,
+          24
+        ]
+      },
+      "links": {
+        "self": "/characters/21"
+      }
+    },
+    {
+      "id": 22,
+      "type": "character",
+      "attributes": {
+        "name": "Spottie Dottie",
+        "fullName": "Spottie Dottie",
+        "species": "dinosaurio antropomórfico",
+        "gender": "femenino",
+        "birthday": "1994-09-20",
+        "birthplace": "Isla Prehistórica",
+        "occupation": "estudiante",
+        "signature": "manchas rosadas y cola larga",
+        "description": "Dinosaurio amable y curioso que quiere saberlo todo sobre el mundo moderno.",
+        "colors": {
+          "primary": "#8ed9a4",
+          "secondary": "#3f7d55"
+        }
+      },
+      "image": {
+        "url": "/images/characters/spottie-dottie.webp",
+        "alt": "Retrato ilustrado de Spottie Dottie",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          9
+        ],
+        "locations": [
+          11,
+          16
+        ],
+        "episodes": [
+          18,
+          29
+        ]
+      },
+      "links": {
+        "self": "/characters/22"
+      }
+    },
+    {
+      "id": 23,
+      "type": "character",
+      "attributes": {
+        "name": "Patty",
+        "fullName": "Patty",
+        "species": "coneja antropomórfica",
+        "gender": "femenino",
+        "birthday": "1988-03-21",
+        "birthplace": "Sanrio Town",
+        "occupation": "estudiante",
+        "signature": "orejas largas y vestido amarillo",
+        "description": "Amiga de Jimmy. Es una coneja dulce y optimista que siempre ve el lado positivo de las cosas.",
+        "colors": {
+          "primary": "#f6d365",
+          "secondary": "#b58916"
+        }
+      },
+      "image": {
+        "url": "/images/characters/patty.webp",
+        "alt": "Retrato ilustrado de Patty",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          24
+        ],
+        "locations": [
+          2,
+          5,
+          15
+        ],
+        "episodes": [
+          5,
+          17,
+          27
+        ]
+      },
+      "links": {
+        "self": "/characters/23"
+      }
+    },
+    {
+      "id": 24,
+      "type": "character",
+      "attributes": {
+        "name": "Jimmy",
+        "fullName": "Jimmy",
+        "species": "oso antropomórfico",
+        "gender": "masculino",
+        "birthday": "1988-09-09",
+        "birthplace": "Sanrio Town",
+        "occupation": "estudiante",
+        "signature": "pelaje marrón y gorro rojo",
+        "description": "Mejor amigo de Patty. Es un oso curioso y algo torpe que siempre termina metiéndose en situaciones divertidas.",
+        "colors": {
+          "primary": "#c89b7b",
+          "secondary": "#6d4630"
+        }
+      },
+      "image": {
+        "url": "/images/characters/jimmy.webp",
+        "alt": "Retrato ilustrado de Jimmy",
+        "width": 600,
+        "height": 600
+      },
+      "relationships": {
+        "family": [],
+        "friends": [
+          1,
+          23
+        ],
+        "locations": [
+          2,
+          3,
+          5
+        ],
+        "episodes": [
+          5,
+          16
+        ]
+      },
+      "links": {
+        "self": "/characters/24"
+      }
+    }
+  ]
+}

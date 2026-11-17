@@ -1,0 +1,113 @@
+---
+// Imagen de bienvenida ubicada en public/images/
+const imagen = '/images/bienvenida-hellokitty.jpg';
+---
+
+<section class="inicio" id="inicio" aria-labelledby="bienvenida-titulo">
+	<img
+		class="imagen-fondo"
+		src={imagen}
+		alt=""
+		aria-hidden="true"
+		width="736"
+		height="736"
+		fetchpriority="high"
+	/>
+	<div class="capa" aria-hidden="true"></div>
+
+	<div class="contenido">
+		<h1 id="bienvenida-titulo">Bienvenidos a la API de Hello Kitty and Friends</h1>
+		<p>
+			Descubre los personajes, capítulos y lugares del universo Hello Kitty en un solo lugar.
+		</p>
+	</div>
+</section>
+
+<style>
+	.inicio {
+		position: relative;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 70vh;
+		padding: 4rem 1rem;
+		overflow: hidden;
+		background: #fff0f5;
+		scroll-margin-top: 4.5rem;
+	}
+
+	.imagen-fondo {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: center;
+		z-index: 0;
+		animation: movimiento-fondo 20s ease-in-out infinite;
+		will-change: transform;
+	}
+
+	/* Capa translúcida para que el texto se lea por encima de la imagen */
+	.capa {
+		position: absolute;
+		inset: 0;
+		z-index: 1;
+		background: linear-gradient(
+			to bottom,
+			rgba(255, 240, 245, 0.45) 0%,
+			rgba(255, 255, 255, 0.8) 100%
+		);
+	}
+
+	.contenido {
+		position: relative;
+		z-index: 2;
+		max-width: 760px;
+		padding: 2.5rem;
+		text-align: center;
+		background: rgba(255, 255, 255, 0.82);
+		border: 1px solid rgba(255, 255, 255, 0.9);
+		border-radius: 20px;
+		box-shadow: 0 16px 40px rgba(214, 51, 108, 0.18);
+		backdrop-filter: blur(6px);
+	}
+
+	.contenido h1 {
+		margin: 0 0 1rem;
+		color: #d6336c;
+		font-size: clamp(2rem, 4vw, 3rem);
+		line-height: 1.2;
+	}
+
+	.contenido p {
+		margin: 0;
+		color: #495057;
+		font-size: 1.1rem;
+		line-height: 1.6;
+	}
+
+	@keyframes movimiento-fondo {
+		0% {
+			transform: scale(1.05) translate(0, 0);
+		}
+		50% {
+			transform: scale(1.15) translate(-1.5%, 1%);
+		}
+		100% {
+			transform: scale(1.05) translate(0, 0);
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.imagen-fondo {
+			animation: none;
+		}
+	}
+
+	@media (max-width: 700px) {
+		.contenido {
+			padding: 1.5rem;
+		}
+	}
+</style>

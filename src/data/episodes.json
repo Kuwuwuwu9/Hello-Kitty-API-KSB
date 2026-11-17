@@ -1,0 +1,1003 @@
+{
+  "meta": {
+    "resource": "episodes",
+    "version": "2.0.0",
+    "total": 30,
+    "note": "Capítulos representativos del universo Hello Kitty, numerados por temporada."
+  },
+  "data": [
+    {
+      "id": 1,
+      "type": "episode",
+      "attributes": {
+        "title": "El cumpleaños de Kitty",
+        "synopsis": "Hello Kitty prepara una fiesta de cumpleaños en casa y todos sus amigos colaboran con los preparativos.",
+        "season": 1,
+        "number": 1,
+        "durationMinutes": 12,
+        "airDate": "1974-11-01"
+      },
+      "image": {
+        "url": "/images/episodes/t01-e01.svg",
+        "alt": "Portada del capítulo 1: El cumpleaños de Kitty",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          6
+        ],
+        "locations": [
+          1
+        ]
+      },
+      "links": {
+        "self": "/episodes/1"
+      }
+    },
+    {
+      "id": 2,
+      "type": "episode",
+      "attributes": {
+        "title": "Una aventura en el parque",
+        "synopsis": "Kitty y Dear Daniel exploran el parque y descubren un secreto escondido entre los árboles.",
+        "season": 1,
+        "number": 2,
+        "durationMinutes": 13,
+        "airDate": "1974-11-08"
+      },
+      "image": {
+        "url": "/images/episodes/t01-e02.svg",
+        "alt": "Portada del capítulo 2: Una aventura en el parque",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          3,
+          7,
+          10
+        ],
+        "locations": [
+          3
+        ]
+      },
+      "links": {
+        "self": "/episodes/2"
+      }
+    },
+    {
+      "id": 3,
+      "type": "episode",
+      "attributes": {
+        "title": "Las galletas de Mimmy",
+        "synopsis": "Mimmy intenta hornear galletas para sorprender a su hermana, pero algo sale mal en la cocina.",
+        "season": 1,
+        "number": 3,
+        "durationMinutes": 11,
+        "airDate": "1974-11-15"
+      },
+      "image": {
+        "url": "/images/episodes/t01-e03.svg",
+        "alt": "Portada del capítulo 3: Las galletas de Mimmy",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "locations": [
+          1,
+          2
+        ]
+      },
+      "links": {
+        "self": "/episodes/3"
+      }
+    },
+    {
+      "id": 4,
+      "type": "episode",
+      "attributes": {
+        "title": "El concurso de dibujo",
+        "synopsis": "En la escuela se organiza un concurso de dibujo y Kitty descubre el talento oculto de Keroppi.",
+        "season": 1,
+        "number": 4,
+        "durationMinutes": 12,
+        "airDate": "1974-11-22"
+      },
+      "image": {
+        "url": "/images/episodes/t01-e04.svg",
+        "alt": "Portada del capítulo 4: El concurso de dibujo",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          3,
+          6,
+          9
+        ],
+        "locations": [
+          2,
+          4
+        ]
+      },
+      "links": {
+        "self": "/episodes/4"
+      }
+    },
+    {
+      "id": 5,
+      "type": "episode",
+      "attributes": {
+        "title": "El primer día de escuela",
+        "synopsis": "Mimmy se siente nerviosa por su primer día de clases y Kitty la acompaña para darle ánimo.",
+        "season": 1,
+        "number": 5,
+        "durationMinutes": 13,
+        "airDate": "1974-12-06"
+      },
+      "image": {
+        "url": "/images/episodes/t01-e05.svg",
+        "alt": "Portada del capítulo 5: El primer día de escuela",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          23,
+          24
+        ],
+        "locations": [
+          2
+        ]
+      },
+      "links": {
+        "self": "/episodes/5"
+      }
+    },
+    {
+      "id": 6,
+      "type": "episode",
+      "attributes": {
+        "title": "La sorpresa de Dear Daniel",
+        "synopsis": "Daniel prepara una sorpresa especial para Kitty, pero necesita ayuda para mantenerla en secreto.",
+        "season": 1,
+        "number": 6,
+        "durationMinutes": 11,
+        "airDate": "1974-12-13"
+      },
+      "image": {
+        "url": "/images/episodes/t01-e06.svg",
+        "alt": "Portada del capítulo 6: La sorpresa de Dear Daniel",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          3,
+          8,
+          10
+        ],
+        "locations": [
+          3,
+          5
+        ]
+      },
+      "links": {
+        "self": "/episodes/6"
+      }
+    },
+    {
+      "id": 7,
+      "type": "episode",
+      "attributes": {
+        "title": "Un día de lluvia",
+        "synopsis": "La lluvia arruina los planes del grupo, pero encuentran formas creativas de divertirse en casa.",
+        "season": 1,
+        "number": 7,
+        "durationMinutes": 12,
+        "airDate": "1974-12-20"
+      },
+      "image": {
+        "url": "/images/episodes/t01-e07.svg",
+        "alt": "Portada del capítulo 7: Un día de lluvia",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          6,
+          19
+        ],
+        "locations": [
+          1,
+          9
+        ]
+      },
+      "links": {
+        "self": "/episodes/7"
+      }
+    },
+    {
+      "id": 8,
+      "type": "episode",
+      "attributes": {
+        "title": "La merienda de Pompompurin",
+        "synopsis": "Pompompurin comparte su pudín favorito con todos durante una merienda en el café.",
+        "season": 1,
+        "number": 8,
+        "durationMinutes": 13,
+        "airDate": "1974-12-27"
+      },
+      "image": {
+        "url": "/images/episodes/t01-e08.svg",
+        "alt": "Portada del capítulo 8: La merienda de Pompompurin",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          6,
+          18,
+          19
+        ],
+        "locations": [
+          9
+        ]
+      },
+      "links": {
+        "self": "/episodes/8"
+      }
+    },
+    {
+      "id": 9,
+      "type": "episode",
+      "attributes": {
+        "title": "El secreto del jardín",
+        "synopsis": "Kitty encuentra una puerta pequeña en el jardín que conduce a un mundo de flores diminutas.",
+        "season": 1,
+        "number": 9,
+        "durationMinutes": 11,
+        "airDate": "1975-01-03"
+      },
+      "image": {
+        "url": "/images/episodes/t01-e09.svg",
+        "alt": "Portada del capítulo 9: El secreto del jardín",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          4,
+          17
+        ],
+        "locations": [
+          1,
+          12
+        ]
+      },
+      "links": {
+        "self": "/episodes/9"
+      }
+    },
+    {
+      "id": 10,
+      "type": "episode",
+      "attributes": {
+        "title": "La caminata nocturna",
+        "synopsis": "Un paseo bajo las estrellas se convierte en una aventura cuando se pierden en el bosque.",
+        "season": 1,
+        "number": 10,
+        "durationMinutes": 12,
+        "airDate": "1975-01-10"
+      },
+      "image": {
+        "url": "/images/episodes/t01-e10.svg",
+        "alt": "Portada del capítulo 10: La caminata nocturna",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          3,
+          13,
+          14
+        ],
+        "locations": [
+          3,
+          19
+        ]
+      },
+      "links": {
+        "self": "/episodes/10"
+      }
+    },
+    {
+      "id": 11,
+      "type": "episode",
+      "attributes": {
+        "title": "Misterio en Mariland",
+        "synopsis": "Kitty y My Melody investigan la desaparición de las fresas del bosque, con Kuromi como principal sospechosa.",
+        "season": 2,
+        "number": 1,
+        "durationMinutes": 13,
+        "airDate": "1975-01-18"
+      },
+      "image": {
+        "url": "/images/episodes/t02-e01.svg",
+        "alt": "Portada del capítulo 1: Misterio en Mariland",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "locations": [
+          6,
+          7,
+          12
+        ]
+      },
+      "links": {
+        "self": "/episodes/11"
+      }
+    },
+    {
+      "id": 12,
+      "type": "episode",
+      "attributes": {
+        "title": "El invento de Chococat",
+        "synopsis": "Chococat presenta una máquina que traduce el lenguaje de los animales y causa confusión en el pueblo.",
+        "season": 2,
+        "number": 2,
+        "durationMinutes": 11,
+        "airDate": "1975-02-14"
+      },
+      "image": {
+        "url": "/images/episodes/t02-e02.svg",
+        "alt": "Portada del capítulo 2: El invento de Chococat",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          3,
+          7,
+          10,
+          11
+        ],
+        "locations": [
+          5,
+          18
+        ]
+      },
+      "links": {
+        "self": "/episodes/12"
+      }
+    },
+    {
+      "id": 13,
+      "type": "episode",
+      "attributes": {
+        "title": "La pandilla de Kuromi",
+        "synopsis": "Kuromi y Badtz-Maru organizan una broma que termina poniendo en aprietos a todo el grupo.",
+        "season": 2,
+        "number": 3,
+        "durationMinutes": 12,
+        "airDate": "1975-03-21"
+      },
+      "image": {
+        "url": "/images/episodes/t02-e03.svg",
+        "alt": "Portada del capítulo 3: La pandilla de Kuromi",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          4,
+          5,
+          8,
+          12
+        ],
+        "locations": [
+          3,
+          6,
+          15
+        ]
+      },
+      "links": {
+        "self": "/episodes/13"
+      }
+    },
+    {
+      "id": 14,
+      "type": "episode",
+      "attributes": {
+        "title": "Un picnic con los amigos",
+        "synopsis": "Todos los amigos se reúnen para un picnic, pero una tormenta amenaza con arruinar la tarde.",
+        "season": 2,
+        "number": 4,
+        "durationMinutes": 13,
+        "airDate": "1975-04-16"
+      },
+      "image": {
+        "url": "/images/episodes/t02-e04.svg",
+        "alt": "Portada del capítulo 4: Un picnic con los amigos",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          6,
+          8,
+          19
+        ],
+        "locations": [
+          3,
+          9
+        ]
+      },
+      "links": {
+        "self": "/episodes/14"
+      }
+    },
+    {
+      "id": 15,
+      "type": "episode",
+      "attributes": {
+        "title": "Las estrellas gemelas",
+        "synopsis": "Kiki y Lala bajan de la colina de las nubes para repartir sueños a todos los personajes.",
+        "season": 2,
+        "number": 5,
+        "durationMinutes": 11,
+        "airDate": "1975-05-03"
+      },
+      "image": {
+        "url": "/images/episodes/t02-e05.svg",
+        "alt": "Portada del capítulo 5: Las estrellas gemelas",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          13,
+          14,
+          15
+        ],
+        "locations": [
+          19,
+          11
+        ]
+      },
+      "links": {
+        "self": "/episodes/15"
+      }
+    },
+    {
+      "id": 16,
+      "type": "episode",
+      "attributes": {
+        "title": "El concierto de Pekkle",
+        "synopsis": "Pekkle organiza un concierto en la plaza y descubre que su voz puede salvar el evento.",
+        "season": 2,
+        "number": 6,
+        "durationMinutes": 12,
+        "airDate": "1975-05-17"
+      },
+      "image": {
+        "url": "/images/episodes/t02-e06.svg",
+        "alt": "Portada del capítulo 6: El concierto de Pekkle",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          15,
+          20,
+          24
+        ],
+        "locations": [
+          15,
+          20
+        ]
+      },
+      "links": {
+        "self": "/episodes/16"
+      }
+    },
+    {
+      "id": 17,
+      "type": "episode",
+      "attributes": {
+        "title": "La obra de teatro",
+        "synopsis": "La escuela representa una obra sobre una gata valiente y Kitty consigue el papel protagonista.",
+        "season": 2,
+        "number": 7,
+        "durationMinutes": 13,
+        "airDate": "1975-06-07"
+      },
+      "image": {
+        "url": "/images/episodes/t02-e07.svg",
+        "alt": "Portada del capítulo 7: La obra de teatro",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          3,
+          23
+        ],
+        "locations": [
+          2,
+          11
+        ]
+      },
+      "links": {
+        "self": "/episodes/17"
+      }
+    },
+    {
+      "id": 18,
+      "type": "episode",
+      "attributes": {
+        "title": "El viaje a Puroland",
+        "synopsis": "El grupo visita Sanrio Puroland y cada uno encuentra su atracción favorita.",
+        "season": 2,
+        "number": 8,
+        "durationMinutes": 11,
+        "airDate": "1975-06-21"
+      },
+      "image": {
+        "url": "/images/episodes/t02-e08.svg",
+        "alt": "Portada del capítulo 8: El viaje a Puroland",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          5,
+          12,
+          16,
+          22
+        ],
+        "locations": [
+          11
+        ]
+      },
+      "links": {
+        "self": "/episodes/18"
+      }
+    },
+    {
+      "id": 19,
+      "type": "episode",
+      "attributes": {
+        "title": "La carrera de Sanrio Town",
+        "synopsis": "Se organiza una carrera benéfica y los amigos compiten con ingenio más que con velocidad.",
+        "season": 2,
+        "number": 9,
+        "durationMinutes": 12,
+        "airDate": "1975-07-05"
+      },
+      "image": {
+        "url": "/images/episodes/t02-e09.svg",
+        "alt": "Portada del capítulo 9: La carrera de Sanrio Town",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          8,
+          9,
+          12,
+          21
+        ],
+        "locations": [
+          3,
+          16
+        ]
+      },
+      "links": {
+        "self": "/episodes/19"
+      }
+    },
+    {
+      "id": 20,
+      "type": "episode",
+      "attributes": {
+        "title": "La cena de Tuxedosam",
+        "synopsis": "Tuxedosam invita a Kitty y a sus amigos a una elegante cena en su casa de hielo.",
+        "season": 2,
+        "number": 10,
+        "durationMinutes": 13,
+        "airDate": "1975-07-19"
+      },
+      "image": {
+        "url": "/images/episodes/t02-e10.svg",
+        "alt": "Portada del capítulo 10: La cena de Tuxedosam",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          3,
+          7,
+          9,
+          10
+        ],
+        "locations": [
+          10
+        ]
+      },
+      "links": {
+        "self": "/episodes/20"
+      }
+    },
+    {
+      "id": 21,
+      "type": "episode",
+      "attributes": {
+        "title": "El café más ocupado",
+        "synopsis": "Un día de mucho trabajo en el Café Cinnamon pone a prueba la coordinación de todo el equipo.",
+        "season": 3,
+        "number": 1,
+        "durationMinutes": 11,
+        "airDate": "1975-08-02"
+      },
+      "image": {
+        "url": "/images/episodes/t03-e01.svg",
+        "alt": "Portada del capítulo 1: El café más ocupado",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          7,
+          18,
+          19,
+          20
+        ],
+        "locations": [
+          9
+        ]
+      },
+      "links": {
+        "self": "/episodes/21"
+      }
+    },
+    {
+      "id": 22,
+      "type": "episode",
+      "attributes": {
+        "title": "La expedición al Polo Sur",
+        "synopsis": "El grupo viaja a Samland y ayuda a Tuxedosam a preparar la merienda para sus invitados.",
+        "season": 3,
+        "number": 2,
+        "durationMinutes": 12,
+        "airDate": "1975-08-16"
+      },
+      "image": {
+        "url": "/images/episodes/t03-e02.svg",
+        "alt": "Portada del capítulo 2: La expedición al Polo Sur",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          10,
+          4,
+          6
+        ],
+        "locations": [
+          10
+        ]
+      },
+      "links": {
+        "self": "/episodes/22"
+      }
+    },
+    {
+      "id": 23,
+      "type": "episode",
+      "attributes": {
+        "title": "El tesoro de Don Don",
+        "synopsis": "Keroppi encuentra un mapa antiguo que promete un tesoro escondido en el estanque.",
+        "season": 3,
+        "number": 3,
+        "durationMinutes": 13,
+        "airDate": "1975-08-30"
+      },
+      "image": {
+        "url": "/images/episodes/t03-e03.svg",
+        "alt": "Portada del capítulo 3: El tesoro de Don Don",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          9,
+          11,
+          15
+        ],
+        "locations": [
+          8
+        ]
+      },
+      "links": {
+        "self": "/episodes/23"
+      }
+    },
+    {
+      "id": 24,
+      "type": "episode",
+      "attributes": {
+        "title": "La fiesta de las fresas",
+        "synopsis": "My Melody celebra la cosecha de fresas y todos ayudan a preparar el gran banquete.",
+        "season": 3,
+        "number": 4,
+        "durationMinutes": 11,
+        "airDate": "1975-09-13"
+      },
+      "image": {
+        "url": "/images/episodes/t03-e04.svg",
+        "alt": "Portada del capítulo 4: La fiesta de las fresas",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          4,
+          5,
+          21
+        ],
+        "locations": [
+          12,
+          7
+        ]
+      },
+      "links": {
+        "self": "/episodes/24"
+      }
+    },
+    {
+      "id": 25,
+      "type": "episode",
+      "attributes": {
+        "title": "El gran susto de Hangyodon",
+        "synopsis": "Hangyodon prepara una broma submarina, pero termina asustándose de su propio show.",
+        "season": 3,
+        "number": 5,
+        "durationMinutes": 12,
+        "airDate": "1975-09-27"
+      },
+      "image": {
+        "url": "/images/episodes/t03-e05.svg",
+        "alt": "Portada del capítulo 5: El gran susto de Hangyodon",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          12,
+          16,
+          20
+        ],
+        "locations": [
+          20
+        ]
+      },
+      "links": {
+        "self": "/episodes/25"
+      }
+    },
+    {
+      "id": 26,
+      "type": "episode",
+      "attributes": {
+        "title": "Los nuevos amigos de Cinnamoroll",
+        "synopsis": "Cinnamoroll presenta a Mocha, Chiffon y Espresso al resto del grupo.",
+        "season": 3,
+        "number": 6,
+        "durationMinutes": 13,
+        "airDate": "1975-10-11"
+      },
+      "image": {
+        "url": "/images/episodes/t03-e06.svg",
+        "alt": "Portada del capítulo 6: Los nuevos amigos de Cinnamoroll",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          7,
+          18,
+          19,
+          20
+        ],
+        "locations": [
+          9,
+          15
+        ]
+      },
+      "links": {
+        "self": "/episodes/26"
+      }
+    },
+    {
+      "id": 27,
+      "type": "episode",
+      "attributes": {
+        "title": "El regalo perdido",
+        "synopsis": "Un regalo destinado a Mimmy desaparece y Kitty organiza una búsqueda por todo el pueblo.",
+        "season": 3,
+        "number": 7,
+        "durationMinutes": 11,
+        "airDate": "1975-10-25"
+      },
+      "image": {
+        "url": "/images/episodes/t03-e07.svg",
+        "alt": "Portada del capítulo 7: El regalo perdido",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          3,
+          23
+        ],
+        "locations": [
+          5,
+          13,
+          14
+        ]
+      },
+      "links": {
+        "self": "/episodes/27"
+      }
+    },
+    {
+      "id": 28,
+      "type": "episode",
+      "attributes": {
+        "title": "La tormenta en la colina",
+        "synopsis": "Una tormenta sorprende a Kiki y Lala en la colina de las nubes y sus amigos acuden al rescate.",
+        "season": 3,
+        "number": 8,
+        "durationMinutes": 12,
+        "airDate": "1975-11-08"
+      },
+      "image": {
+        "url": "/images/episodes/t03-e08.svg",
+        "alt": "Portada del capítulo 8: La tormenta en la colina",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          13,
+          14,
+          10
+        ],
+        "locations": [
+          19
+        ]
+      },
+      "links": {
+        "self": "/episodes/28"
+      }
+    },
+    {
+      "id": 29,
+      "type": "episode",
+      "attributes": {
+        "title": "El mural de la amistad",
+        "synopsis": "Los amigos pintan un mural en la escuela que representa todas sus aventuras juntos.",
+        "season": 3,
+        "number": 9,
+        "durationMinutes": 13,
+        "airDate": "1975-11-22"
+      },
+      "image": {
+        "url": "/images/episodes/t03-e09.svg",
+        "alt": "Portada del capítulo 9: El mural de la amistad",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          2,
+          4,
+          6,
+          11,
+          22
+        ],
+        "locations": [
+          2,
+          14
+        ]
+      },
+      "links": {
+        "self": "/episodes/29"
+      }
+    },
+    {
+      "id": 30,
+      "type": "episode",
+      "attributes": {
+        "title": "El gran regreso",
+        "synopsis": "Kitty y sus amigos organizan una sorpresa final para celebrar su amistad después de todas las aventuras.",
+        "season": 3,
+        "number": 10,
+        "durationMinutes": 11,
+        "airDate": "1975-12-06"
+      },
+      "image": {
+        "url": "/images/episodes/t03-e10.svg",
+        "alt": "Portada del capítulo 10: El gran regreso",
+        "width": 1280,
+        "height": 720
+      },
+      "relationships": {
+        "characters": [
+          1,
+          5,
+          11,
+          12,
+          13,
+          14
+        ],
+        "locations": [
+          5,
+          9,
+          15
+        ]
+      },
+      "links": {
+        "self": "/episodes/30"
+      }
+    }
+  ]
+}

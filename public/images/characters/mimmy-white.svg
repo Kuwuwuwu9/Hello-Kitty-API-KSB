@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Mimmy White">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#b8860b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" rx="48" fill="url(#bg)"/>
+  <circle cx="400" cy="390" r="300" fill="#ffffff" opacity="0.14"/>
+  <polygon points="238,255 206,96 352,196" fill="#fffdf9" stroke="#b8860b" stroke-width="8" stroke-linejoin="round"/>
+  <polygon points="562,255 594,96 448,196" fill="#fffdf9" stroke="#b8860b" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="400" cy="385" r="225" fill="#fffdf9" stroke="#b8860b" stroke-width="8"/>
+  <ellipse cx="322" cy="358" rx="19" ry="29" fill="#2b2b2b"/>
+  <ellipse cx="478" cy="358" rx="19" ry="29" fill="#2b2b2b"/>
+  <ellipse cx="400" cy="418" rx="16" ry="11" fill="#ffd166"/>
+  <path d="M310 420 L226 402 M310 438 L230 452 M490 420 L574 402 M490 438 L570 452" stroke="#7b6b66" stroke-width="6" stroke-linecap="round"/>
+  <path d="M300 316 Q322 296 344 316 M456 316 Q478 296 500 316" fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round"/>
+  <g transform="translate(578 172) rotate(-18)">
+    <ellipse cx="-34" cy="0" rx="36" ry="25" fill="#ffd166" stroke="#b8860b" stroke-width="6"/>
+    <ellipse cx="34" cy="0" rx="36" ry="25" fill="#ffd166" stroke="#b8860b" stroke-width="6"/>
+    <circle cx="0" cy="0" r="15" fill="#b8860b"/>
+  </g>
+  <rect x="0" y="668" width="800" height="132" fill="#1d2433" opacity="0.82"/>
+  <text x="400" y="752" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Mimmy White</text>
+</svg>

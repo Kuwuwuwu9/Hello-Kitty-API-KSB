@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Estanque Don Don">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bde0fe"/>
+      <stop offset="1" stop-color="#eaf6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <circle cx="150" cy="130" r="66" fill="#ffe066"/>
+  <circle cx="310" cy="95" r="42" fill="#ffffff" opacity="0.85"/>
+  <circle cx="370" cy="120" r="32" fill="#ffffff" opacity="0.7"/>
+  <rect x="0" y="490" width="1200" height="185" fill="#a8d5a2"/>
+  <rect x="0" y="545" width="1200" height="130" fill="#8ec98a"/>
+  <rect x="565" y="330" width="24" height="160" fill="#8b5e3c"/>
+    <circle cx="577" cy="290" r="95" fill="#52b788"/>
+    <circle cx="690" cy="330" r="65" fill="#52b788" opacity="0.85"/>
+    <rect x="400" y="460" width="360" height="30" rx="15" fill="#3d6b46"/>
+  <rect x="0" y="0" width="1200" height="112" fill="#1d2433" opacity="0.86"/>
+  <text x="48" y="72" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Estanque Don Don</text>
+  <text x="1152" y="72" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#52b788">NATURAL</text>
+</svg>

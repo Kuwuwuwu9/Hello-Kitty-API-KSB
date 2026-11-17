@@ -1,0 +1,241 @@
+---
+import Welcome from '../components/Welcome.astro';
+import Layout from '../layouts/Layout.astro';
+import characters from '../data/characters.json';
+import episodes from '../data/episodes.json';
+
+// Relaciona cada personaje con sus capítulos usando los IDs de `relationships`.
+const episodiosPorId = new Map(episodes.data.map((episodio) => [episodio.id, episodio]));
+const personajes = characters.data.map((personaje) => ({
+	...personaje,
+	capitulos: personaje.relationships.episodes.flatMap((id) => {
+		const episodio = episodiosPorId.get(id);
+		return episodio ? [episodio] : [];
+	}),
+}));
+---
+
+<Layout>
+	<Welcome />
+
+	<section class="personajes" id="personajes" aria-labelledby="titulo-personajes">
+		<div class="contenedor">
+			<header class="cabecera-seccion">
+				<h2 id="titulo-personajes">Personajes</h2>
+				<p>
+					{characters.meta.total} personajes del universo Hello Kitty y sus
+					{episodes.meta.total} capítulos. Datos de la API local.
+				</p>
+			</header>
+
+			<div class="rejilla">
+				{
+					personajes.map((personaje) => (
+						<article
+							class="tarjeta"
+							style={`--color-personaje: ${personaje.attributes.colors.primary};`}
+						>
+							<div class="tarjeta-cabecera">
+								<img
+									class="retrato"
+									src={personaje.image.url}
+									alt={personaje.image.alt}
+									width="64"
+									height="64"
+									loading="lazy"
+								/>
+								<div>
+									<h3>{personaje.attributes.name}</h3>
+									<p class="nombre-completo">{personaje.attributes.fullName}</p>
+								</div>
+								<span class="especie">{personaje.attributes.species}</span>
+							</div>
+							<p class="descripcion">{personaje.attributes.description}</p>
+							<p class="detalles">
+								<strong>Cumpleaños:</strong> {personaje.attributes.birthday} ·
+								<strong>Seña:</strong> {personaje.attributes.signature}
+							</p>
+							<details class="capitulos">
+								<summary>Ver {personaje.capitulos.length} capítulos</summary>
+								<ol>
+									{personaje.capitulos.map((capitulo) => (
+										<li>
+											<strong>
+												T{capitulo.attributes.season} E{capitulo.attributes.number} ·
+												{capitulo.attributes.title}
+											</strong>
+											<span class="meta">
+												{capitulo.attributes.airDate} · {capitulo.attributes.durationMinutes} min
+											</span>
+											<p>{capitulo.attributes.synopsis}</p>
+										</li>
+									))}
+								</ol>
+							</details>
+						</article>
+					))
+				}
+			</div>
+		</div>
+	</section>
+</Layout>
+
+<style>
+	.personajes {
+		padding: 3rem 1rem;
+		background: #fffafa;
+		border-top: 1px solid #f7c8d8;
+		/* Evita que el header fijo tape el título al saltar con el ancla */
+		scroll-margin-top: 4.5rem;
+	}
+
+	.contenedor {
+		max-width: 1100px;
+		margin: 0 auto;
+	}
+
+	.cabecera-seccion {
+		margin-bottom: 2rem;
+	}
+
+	.cabecera-seccion h2 {
+		margin: 0 0 0.5rem;
+		color: #d6336c;
+		font-size: 2rem;
+	}
+
+	.cabecera-seccion p {
+		margin: 0;
+		color: #6c757d;
+	}
+
+	.rejilla {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: 1.25rem;
+	}
+
+	.tarjeta {
+		position: relative;
+		z-index: 1;
+		padding: 1.25rem;
+		background: #fff;
+		border: 1px solid #f7c8d8;
+		border-top: 4px solid var(--color-personaje, #d6336c);
+		border-radius: 14px;
+		box-shadow: 0 4px 14px rgba(214, 51, 108, 0.08);
+		transition:
+			transform 0.25s ease,
+			box-shadow 0.25s ease;
+	}
+
+	.tarjeta:hover {
+		z-index: 2;
+		transform: translateY(-6px) scale(1.03);
+		box-shadow: 0 14px 30px rgba(214, 51, 108, 0.22);
+	}
+
+	.tarjeta-cabecera {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		flex-wrap: wrap;
+	}
+
+	.retrato {
+		width: 64px;
+		height: 64px;
+		object-fit: contain;
+		background: #fff0f5;
+		border-radius: 12px;
+	}
+
+	.tarjeta h3 {
+		margin: 0;
+		color: #343a40;
+		font-size: 1.2rem;
+	}
+
+	.nombre-completo {
+		margin: 0.1rem 0 0;
+		color: #6c757d;
+		font-size: 0.8rem;
+	}
+
+	.especie {
+		margin-left: auto;
+		padding: 0.2rem 0.6rem;
+		background: #fff0f5;
+		border-radius: 999px;
+		color: #d6336c;
+		font-size: 0.75rem;
+		font-weight: 600;
+	}
+
+	.descripcion,
+	.detalles {
+		margin: 0.75rem 0 0;
+		color: #495057;
+		font-size: 0.9rem;
+		line-height: 1.5;
+	}
+
+	.detalles strong {
+		color: #343a40;
+	}
+
+	.capitulos {
+		margin-top: 1rem;
+		border-top: 1px solid #f7c8d8;
+		padding-top: 0.75rem;
+	}
+
+	.capitulos summary {
+		color: #d6336c;
+		font-weight: 600;
+		font-size: 0.9rem;
+		cursor: pointer;
+	}
+
+	.capitulos ol {
+		margin: 0.75rem 0 0;
+		padding-left: 1.25rem;
+	}
+
+	.capitulos li {
+		padding: 0.5rem 0;
+		font-size: 0.875rem;
+	}
+
+	.capitulos li + li {
+		border-top: 1px dashed #f7c8d8;
+	}
+
+	.capitulos li strong {
+		display: block;
+		color: #343a40;
+	}
+
+	.meta {
+		display: block;
+		margin-top: 0.15rem;
+		color: #d6336c;
+		font-size: 0.75rem;
+	}
+
+	.capitulos li p {
+		margin: 0.35rem 0 0;
+		color: #6c757d;
+		line-height: 1.45;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.tarjeta {
+			transition: none;
+		}
+
+		.tarjeta:hover {
+			transform: none;
+		}
+	}
+</style>

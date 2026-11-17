@@ -1,0 +1,64 @@
+---
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro Basics</title>
+	</head>
+	<body>
+		<Header />
+		<slot />
+		<Footer />
+	</body>
+</html>
+
+<style is:global>
+	/* Fredoka: redondeada y tierna para títulos y controles.
+	   Nunito: suave y legible para el texto cuerpo. */
+	@font-face {
+		font-family: 'Fredoka';
+		src: url('/fonts/fredoka-latin.woff2') format('woff2');
+		font-style: normal;
+		font-weight: 300 700;
+		font-display: swap;
+	}
+
+	@font-face {
+		font-family: 'Nunito';
+		src: url('/fonts/nunito-latin.woff2') format('woff2');
+		font-style: normal;
+		font-weight: 200 1000;
+		font-display: swap;
+	}
+
+	html,
+	body {
+		margin: 0;
+		width: 100%;
+		height: 100%;
+	}
+
+	body {
+		font-family: 'Nunito', 'Trebuchet MS', sans-serif;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6,
+	a,
+	button,
+	summary {
+		font-family: 'Fredoka', 'Trebuchet MS', sans-serif;
+	}
+</style>
