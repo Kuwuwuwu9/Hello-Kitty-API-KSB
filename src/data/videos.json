@@ -1,0 +1,1210 @@
+{
+  "meta": {
+    "resource": "videos",
+    "version": "2.0.0",
+    "total": 48,
+    "note": "Videos de YouTube verificados y relacionados con la descripción de cada personaje de characters.json."
+  },
+  "data": [
+    {
+      "id": 1,
+      "type": "video",
+      "attributes": {
+        "title": "Hello Kitty Holiday Cookie Swap (Part 1) | Hello Kitty and Friends Supercute Adventures S8 EP13",
+        "youtubeId": "kBNYjAX_4Xw",
+        "url": "https://www.youtube.com/watch?v=kBNYjAX_4Xw",
+        "embedUrl": "https://www.youtube.com/embed/kBNYjAX_4Xw",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:45",
+        "thumbnail": "https://i.ytimg.com/vi/kBNYjAX_4Xw/hqdefault.jpg",
+        "characterName": "Hello Kitty",
+        "characterDescription": "Personaje principal de Sanrio. Es una niña alegre y amable que vive con su familia en las afueras de Londres. Le encanta hornear galletas, coleccionar cosas lindas y pasar tiempo con sus amigos.",
+        "relevance": "Muestra a Hello Kitty organizando una fiesta para hornear e intercambiar galletas con sus amigos."
+      },
+      "relationships": {
+        "characters": [
+          1
+        ]
+      },
+      "links": {
+        "self": "/videos/1",
+        "youtube": "https://www.youtube.com/watch?v=kBNYjAX_4Xw"
+      }
+    },
+    {
+      "id": 2,
+      "type": "video",
+      "attributes": {
+        "title": "Hello Kitty's Bake Off | Hello Kitty and Friends Supercute Adventures S2 EP 4",
+        "youtubeId": "AgshOeKcdGY",
+        "url": "https://www.youtube.com/watch?v=AgshOeKcdGY",
+        "embedUrl": "https://www.youtube.com/embed/AgshOeKcdGY",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:52",
+        "thumbnail": "https://i.ytimg.com/vi/AgshOeKcdGY/hqdefault.jpg",
+        "characterName": "Hello Kitty",
+        "characterDescription": "Personaje principal de Sanrio. Es una niña alegre y amable que vive con su familia en las afueras de Londres. Le encanta hornear galletas, coleccionar cosas lindas y pasar tiempo con sus amigos.",
+        "relevance": "Relacionado con su afición por hornear y compartir momentos alegres en la cocina con sus amigos."
+      },
+      "relationships": {
+        "characters": [
+          1
+        ]
+      },
+      "links": {
+        "self": "/videos/2",
+        "youtube": "https://www.youtube.com/watch?v=AgshOeKcdGY"
+      }
+    },
+    {
+      "id": 3,
+      "type": "video",
+      "attributes": {
+        "title": "Cinnamoroll Helps Hello Kitty & Mimmy! 🍎 Sweet Sister Story  | Sanrio Kids - Cartoons & Kids Songs",
+        "youtubeId": "NKMibnd7a9k",
+        "url": "https://www.youtube.com/watch?v=NKMibnd7a9k",
+        "embedUrl": "https://www.youtube.com/embed/NKMibnd7a9k",
+        "channel": "Sanrio Kids - Cartoons & Kids Songs",
+        "duration": "8:55",
+        "thumbnail": "https://i.ytimg.com/vi/NKMibnd7a9k/hqdefault.jpg",
+        "characterName": "Mimmy White",
+        "characterDescription": "Hermana gemela de Hello Kitty. Es más tímida y reservada, disfruta leyendo y dibujando. Siempre acompaña a Kitty en sus aventuras.",
+        "relevance": "Historia centrada en el vínculo de hermanas gemelas entre Hello Kitty y Mimmy en sus aventuras."
+      },
+      "relationships": {
+        "characters": [
+          2
+        ]
+      },
+      "links": {
+        "self": "/videos/3",
+        "youtube": "https://www.youtube.com/watch?v=NKMibnd7a9k"
+      }
+    },
+    {
+      "id": 4,
+      "type": "video",
+      "attributes": {
+        "title": "Hello Kitty - The Wonderful Sisters",
+        "youtubeId": "WfoJ6hfT4ko",
+        "url": "https://www.youtube.com/watch?v=WfoJ6hfT4ko",
+        "embedUrl": "https://www.youtube.com/embed/WfoJ6hfT4ko",
+        "channel": "Robert Butler",
+        "duration": "26:02",
+        "thumbnail": "https://i.ytimg.com/vi/WfoJ6hfT4ko/hqdefault.jpg",
+        "characterName": "Mimmy White",
+        "characterDescription": "Hermana gemela de Hello Kitty. Es más tímida y reservada, disfruta leyendo y dibujando. Siempre acompaña a Kitty en sus aventuras.",
+        "relevance": "Episodio clásico sobre la relación de hermanas gemelas de Hello Kitty y Mimmy."
+      },
+      "relationships": {
+        "characters": [
+          2
+        ]
+      },
+      "links": {
+        "self": "/videos/4",
+        "youtube": "https://www.youtube.com/watch?v=WfoJ6hfT4ko"
+      }
+    },
+    {
+      "id": 5,
+      "type": "video",
+      "attributes": {
+        "title": "Hello Kitty’s Dear, Dear Daniel | Hello Kitty and Friends Supercute Adventures S10 EP12",
+        "youtubeId": "vKTEUsctHiM",
+        "url": "https://www.youtube.com/watch?v=vKTEUsctHiM",
+        "embedUrl": "https://www.youtube.com/embed/vKTEUsctHiM",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:38",
+        "thumbnail": "https://i.ytimg.com/vi/vKTEUsctHiM/hqdefault.jpg",
+        "characterName": "Dear Daniel",
+        "characterDescription": "Mejor amigo y pretendiente de Hello Kitty. Es un gato curioso y aventurero al que le encanta explorar y cantar.",
+        "relevance": "Episodio dedicado a la amistad especial y aventuras de Dear Daniel junto a Hello Kitty."
+      },
+      "relationships": {
+        "characters": [
+          3
+        ]
+      },
+      "links": {
+        "self": "/videos/5",
+        "youtube": "https://www.youtube.com/watch?v=vKTEUsctHiM"
+      }
+    },
+    {
+      "id": 6,
+      "type": "video",
+      "attributes": {
+        "title": "Dear Daniel & Hello Kitty Dancing & Singing Performance at Sanrio Puroland",
+        "youtubeId": "7364NmTW1yM",
+        "url": "https://www.youtube.com/watch?v=7364NmTW1yM",
+        "embedUrl": "https://www.youtube.com/embed/7364NmTW1yM",
+        "channel": "SuesKawaiiCollection",
+        "duration": "2:52",
+        "thumbnail": "https://i.ytimg.com/vi/7364NmTW1yM/hqdefault.jpg",
+        "characterName": "Dear Daniel",
+        "characterDescription": "Mejor amigo y pretendiente de Hello Kitty. Es un gato curioso y aventurero al que le encanta explorar y cantar.",
+        "relevance": "Presentación musical de Dear Daniel cantando y bailando junto a Hello Kitty."
+      },
+      "relationships": {
+        "characters": [
+          3
+        ]
+      },
+      "links": {
+        "self": "/videos/6",
+        "youtube": "https://www.youtube.com/watch?v=7364NmTW1yM"
+      }
+    },
+    {
+      "id": 7,
+      "type": "video",
+      "attributes": {
+        "title": "¿Qué prefiere My Melody? | Hello Kitty and Friends Supercute Adventures 10 ª Temp EP 03",
+        "youtubeId": "3cjCTTN0UMU",
+        "url": "https://www.youtube.com/watch?v=3cjCTTN0UMU",
+        "embedUrl": "https://www.youtube.com/embed/3cjCTTN0UMU",
+        "channel": "Hello Kitty y Amigos Latinoamérica",
+        "duration": "3:45",
+        "thumbnail": "https://i.ytimg.com/vi/3cjCTTN0UMU/hqdefault.jpg",
+        "characterName": "My Melody",
+        "characterDescription": "Amiga de Hello Kitty. Vive en el bosque de Mariland y es dulce, optimista y protectora de los animales.",
+        "relevance": "Refleja la personalidad dulce y optimista de My Melody junto a sus amigos."
+      },
+      "relationships": {
+        "characters": [
+          4
+        ]
+      },
+      "links": {
+        "self": "/videos/7",
+        "youtube": "https://www.youtube.com/watch?v=3cjCTTN0UMU"
+      }
+    },
+    {
+      "id": 8,
+      "type": "video",
+      "attributes": {
+        "title": "My Melody's Friendship Ultra Blast! | Hello Kitty and Friends Supercute Adventures  S3 EP 1",
+        "youtubeId": "6_nKJ2UeRXE",
+        "url": "https://www.youtube.com/watch?v=6_nKJ2UeRXE",
+        "embedUrl": "https://www.youtube.com/embed/6_nKJ2UeRXE",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:56",
+        "thumbnail": "https://i.ytimg.com/vi/6_nKJ2UeRXE/hqdefault.jpg",
+        "characterName": "My Melody",
+        "characterDescription": "Amiga de Hello Kitty. Vive en el bosque de Mariland y es dulce, optimista y protectora de los animales.",
+        "relevance": "Destaca el espíritu amable y protector de My Melody ayudando a los demás."
+      },
+      "relationships": {
+        "characters": [
+          4
+        ]
+      },
+      "links": {
+        "self": "/videos/8",
+        "youtube": "https://www.youtube.com/watch?v=6_nKJ2UeRXE"
+      }
+    },
+    {
+      "id": 9,
+      "type": "video",
+      "attributes": {
+        "title": "[45 Minutes] Kuromi and My Melody Anniversary Compilation",
+        "youtubeId": "YutA_T_iBzs",
+        "url": "https://www.youtube.com/watch?v=YutA_T_iBzs",
+        "embedUrl": "https://www.youtube.com/embed/YutA_T_iBzs",
+        "channel": "Hello Kitty and Friends",
+        "duration": "46:36",
+        "thumbnail": "https://i.ytimg.com/vi/YutA_T_iBzs/hqdefault.jpg",
+        "characterName": "Kuromi",
+        "characterDescription": "Rival traviesa de My Melody. Aunque aparenta ser rebelde, en el fondo es sensible y secretamente le encantan las cosas lindas.",
+        "relevance": "Recopilación centrada en la divertida rivalidad entre Kuromi y My Melody."
+      },
+      "relationships": {
+        "characters": [
+          5
+        ]
+      },
+      "links": {
+        "self": "/videos/9",
+        "youtube": "https://www.youtube.com/watch?v=YutA_T_iBzs"
+      }
+    },
+    {
+      "id": 10,
+      "type": "video",
+      "attributes": {
+        "title": "Kuromi’s Splashdown Doom? | Hello Kitty and Friends Supercute Adventures S9 EP8",
+        "youtubeId": "C55o-xzc0EI",
+        "url": "https://www.youtube.com/watch?v=C55o-xzc0EI",
+        "embedUrl": "https://www.youtube.com/embed/C55o-xzc0EI",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:39",
+        "thumbnail": "https://i.ytimg.com/vi/C55o-xzc0EI/hqdefault.jpg",
+        "characterName": "Kuromi",
+        "characterDescription": "Rival traviesa de My Melody. Aunque aparenta ser rebelde, en el fondo es sensible y secretamente le encantan las cosas lindas.",
+        "relevance": "Muestra el lado travieso y rebelde pero sensible de Kuromi con sus amigos."
+      },
+      "relationships": {
+        "characters": [
+          5
+        ]
+      },
+      "links": {
+        "self": "/videos/10",
+        "youtube": "https://www.youtube.com/watch?v=C55o-xzc0EI"
+      }
+    },
+    {
+      "id": 11,
+      "type": "video",
+      "attributes": {
+        "title": "Happy Napgus, Pompompurin! | Hello Kitty and Friends Supercute Adventures S3 EP 4",
+        "youtubeId": "lAJskgR9sbg",
+        "url": "https://www.youtube.com/watch?v=lAJskgR9sbg",
+        "embedUrl": "https://www.youtube.com/embed/lAJskgR9sbg",
+        "channel": "Hello Kitty and Friends",
+        "duration": "4:15",
+        "thumbnail": "https://i.ytimg.com/vi/lAJskgR9sbg/hqdefault.jpg",
+        "characterName": "Pompompurin",
+        "characterDescription": "Perrito dorado de carácter tranquilo y amable. Le encanta el pudín, dormir la siesta y pasear con sus amigos.",
+        "relevance": "Episodio dedicado a la afición de Pompompurin por dormir la siesta y pasar tiempo tranquilo."
+      },
+      "relationships": {
+        "characters": [
+          6
+        ]
+      },
+      "links": {
+        "self": "/videos/11",
+        "youtube": "https://www.youtube.com/watch?v=lAJskgR9sbg"
+      }
+    },
+    {
+      "id": 12,
+      "type": "video",
+      "attributes": {
+        "title": "Pompompurin's Milk Pudding | Hello Kitty Cooking Fun",
+        "youtubeId": "VOgRFOTlZ70",
+        "url": "https://www.youtube.com/watch?v=VOgRFOTlZ70",
+        "embedUrl": "https://www.youtube.com/embed/VOgRFOTlZ70",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:24",
+        "thumbnail": "https://i.ytimg.com/vi/VOgRFOTlZ70/hqdefault.jpg",
+        "characterName": "Pompompurin",
+        "characterDescription": "Perrito dorado de carácter tranquilo y amable. Le encanta el pudín, dormir la siesta y pasear con sus amigos.",
+        "relevance": "Video de cocina inspirado en el postre favorito de Pompompurin: el pudín."
+      },
+      "relationships": {
+        "characters": [
+          6
+        ]
+      },
+      "links": {
+        "self": "/videos/12",
+        "youtube": "https://www.youtube.com/watch?v=VOgRFOTlZ70"
+      }
+    },
+    {
+      "id": 13,
+      "type": "video",
+      "attributes": {
+        "title": "Supercute Adventures | La escuela de vuelo de Cinnamoroll - 9ª Temp. / EP 12",
+        "youtubeId": "K5pH6-DMS4U",
+        "url": "https://www.youtube.com/watch?v=K5pH6-DMS4U",
+        "embedUrl": "https://www.youtube.com/embed/K5pH6-DMS4U",
+        "channel": "Hello Kitty y Amigos Latinoamérica",
+        "duration": "3:50",
+        "thumbnail": "https://i.ytimg.com/vi/K5pH6-DMS4U/hqdefault.jpg",
+        "characterName": "Cinnamoroll",
+        "characterDescription": "Cachorro blanco y esponjoso que vuela moviendo sus grandes orejas. Trabaja en el café del señor Mocha y es muy servicial.",
+        "relevance": "Episodio sobre cómo Cinnamoroll vuela moviendo sus grandes orejas."
+      },
+      "relationships": {
+        "characters": [
+          7
+        ]
+      },
+      "links": {
+        "self": "/videos/13",
+        "youtube": "https://www.youtube.com/watch?v=K5pH6-DMS4U"
+      }
+    },
+    {
+      "id": 14,
+      "type": "video",
+      "attributes": {
+        "title": "Hello Kitty and Friends - Supercute Adventures | Dulzura de Cinnamoroll - 5ª Temp. / EP 08",
+        "youtubeId": "bb7kSHr6WOA",
+        "url": "https://www.youtube.com/watch?v=bb7kSHr6WOA",
+        "embedUrl": "https://www.youtube.com/embed/bb7kSHr6WOA",
+        "channel": "Hello Kitty y Amigos Latinoamérica",
+        "duration": "3:51",
+        "thumbnail": "https://i.ytimg.com/vi/bb7kSHr6WOA/hqdefault.jpg",
+        "characterName": "Cinnamoroll",
+        "characterDescription": "Cachorro blanco y esponjoso que vuela moviendo sus grandes orejas. Trabaja en el café del señor Mocha y es muy servicial.",
+        "relevance": "Destaca la naturaleza dulce y servicial de Cinnamoroll ayudando a sus amigos."
+      },
+      "relationships": {
+        "characters": [
+          7
+        ]
+      },
+      "links": {
+        "self": "/videos/14",
+        "youtube": "https://www.youtube.com/watch?v=bb7kSHr6WOA"
+      }
+    },
+    {
+      "id": 15,
+      "type": "video",
+      "attributes": {
+        "title": "Pochacco and the Blue Ribbon | Hello Kitty and Friends Supercute Adventures S5 EP 05",
+        "youtubeId": "v3Hs1awAENY",
+        "url": "https://www.youtube.com/watch?v=v3Hs1awAENY",
+        "embedUrl": "https://www.youtube.com/embed/v3Hs1awAENY",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:51",
+        "thumbnail": "https://i.ytimg.com/vi/v3Hs1awAENY/hqdefault.jpg",
+        "characterName": "Pochacco",
+        "characterDescription": "Perrito enérgico al que le gustan los deportes, correr y comer helado de plátano. Siempre está dispuesto a ayudar.",
+        "relevance": "Muestra la energía de Pochacco en competencias y actividades deportivas."
+      },
+      "relationships": {
+        "characters": [
+          8
+        ]
+      },
+      "links": {
+        "self": "/videos/15",
+        "youtube": "https://www.youtube.com/watch?v=v3Hs1awAENY"
+      }
+    },
+    {
+      "id": 16,
+      "type": "video",
+      "attributes": {
+        "title": "Pochacco’s Birthday (Part 1) | Hello Kitty and Friends Supercute Adventures S11 EP11",
+        "youtubeId": "TeK8XjW31dQ",
+        "url": "https://www.youtube.com/watch?v=TeK8XjW31dQ",
+        "embedUrl": "https://www.youtube.com/embed/TeK8XjW31dQ",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:39",
+        "thumbnail": "https://i.ytimg.com/vi/TeK8XjW31dQ/hqdefault.jpg",
+        "characterName": "Pochacco",
+        "characterDescription": "Perrito enérgico al que le gustan los deportes, correr y comer helado de plátano. Siempre está dispuesto a ayudar.",
+        "relevance": "Aventura de Pochacco celebrando con sus amigos y siempre dispuesto a ayudar."
+      },
+      "relationships": {
+        "characters": [
+          8
+        ]
+      },
+      "links": {
+        "self": "/videos/16",
+        "youtube": "https://www.youtube.com/watch?v=TeK8XjW31dQ"
+      }
+    },
+    {
+      "id": 17,
+      "type": "video",
+      "attributes": {
+        "title": "Keroppi Town PART 1 | Hello Kitty and Friends Supercute Adventures S6 EP10",
+        "youtubeId": "SrXh5b74OzU",
+        "url": "https://www.youtube.com/watch?v=SrXh5b74OzU",
+        "embedUrl": "https://www.youtube.com/embed/SrXh5b74OzU",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:58",
+        "thumbnail": "https://i.ytimg.com/vi/SrXh5b74OzU/hqdefault.jpg",
+        "characterName": "Keroppi",
+        "characterDescription": "Rana verde optimista que vive cerca del estanque Don Don. Es un inventor y aventurero incansable.",
+        "relevance": "Explora la vida de Keroppi en su comunidad y su espíritu entusiasta y aventurero."
+      },
+      "relationships": {
+        "characters": [
+          9
+        ]
+      },
+      "links": {
+        "self": "/videos/17",
+        "youtube": "https://www.youtube.com/watch?v=SrXh5b74OzU"
+      }
+    },
+    {
+      "id": 18,
+      "type": "video",
+      "attributes": {
+        "title": "Keroppi Cares! | Hello Kitty and Friends Supercute Adventures S14 EP11",
+        "youtubeId": "wfq6UdPvN2o",
+        "url": "https://www.youtube.com/watch?v=wfq6UdPvN2o",
+        "embedUrl": "https://www.youtube.com/embed/wfq6UdPvN2o",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:53",
+        "thumbnail": "https://i.ytimg.com/vi/wfq6UdPvN2o/hqdefault.jpg",
+        "characterName": "Keroppi",
+        "characterDescription": "Rana verde optimista que vive cerca del estanque Don Don. Es un inventor y aventurero incansable.",
+        "relevance": "Muestra a Keroppi optimista resolviendo problemas e ideando soluciones para sus amigos."
+      },
+      "relationships": {
+        "characters": [
+          9
+        ]
+      },
+      "links": {
+        "self": "/videos/18",
+        "youtube": "https://www.youtube.com/watch?v=wfq6UdPvN2o"
+      }
+    },
+    {
+      "id": 19,
+      "type": "video",
+      "attributes": {
+        "title": "Tuxedosam's Fashion Show | Hello Kitty and Friends Supercute Adventures S14 EP2",
+        "youtubeId": "DEKuSADVJm0",
+        "url": "https://www.youtube.com/watch?v=DEKuSADVJm0",
+        "embedUrl": "https://www.youtube.com/embed/DEKuSADVJm0",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:54",
+        "thumbnail": "https://i.ytimg.com/vi/DEKuSADVJm0/hqdefault.jpg",
+        "characterName": "Tuxedosam",
+        "characterDescription": "Pingüino elegante y educado. Es un excelente anfitrión al que le encanta recolectar objetos lindos y servir el té.",
+        "relevance": "Destaca el estilo elegante y refinado de Tuxedosam como anfitrión."
+      },
+      "relationships": {
+        "characters": [
+          10
+        ]
+      },
+      "links": {
+        "self": "/videos/19",
+        "youtube": "https://www.youtube.com/watch?v=DEKuSADVJm0"
+      }
+    },
+    {
+      "id": 20,
+      "type": "video",
+      "attributes": {
+        "title": "Hello Kitty Saves the Day - Peter Penguin Tuxedosam",
+        "youtubeId": "YtskUetS30M",
+        "url": "https://www.youtube.com/watch?v=YtskUetS30M",
+        "embedUrl": "https://www.youtube.com/embed/YtskUetS30M",
+        "channel": "mymonkichilife",
+        "duration": "10:57",
+        "thumbnail": "https://i.ytimg.com/vi/YtskUetS30M/hqdefault.jpg",
+        "characterName": "Tuxedosam",
+        "characterDescription": "Pingüino elegante y educado. Es un excelente anfitrión al que le encanta recolectar objetos lindos y servir el té.",
+        "relevance": "Episodio clásico protagonizado por el educado pingüino Tuxedosam."
+      },
+      "relationships": {
+        "characters": [
+          10
+        ]
+      },
+      "links": {
+        "self": "/videos/20",
+        "youtube": "https://www.youtube.com/watch?v=YtskUetS30M"
+      }
+    },
+    {
+      "id": 21,
+      "type": "video",
+      "attributes": {
+        "title": "Rocket Chococat Part 1 | Hello Kitty and Friends Supercute Adventures S14 EP3",
+        "youtubeId": "CNtX5dnDIeY",
+        "url": "https://www.youtube.com/watch?v=CNtX5dnDIeY",
+        "embedUrl": "https://www.youtube.com/embed/CNtX5dnDIeY",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:39",
+        "thumbnail": "https://i.ytimg.com/vi/CNtX5dnDIeY/hqdefault.jpg",
+        "characterName": "Chococat",
+        "characterDescription": "Gato curioso y aficionado a la tecnología. Sus bigotes funcionan como antenas y siempre está construyendo artefactos nuevos.",
+        "relevance": "Muestra a Chococat construyendo un cohete gracias a su pasión por los inventos y la tecnología."
+      },
+      "relationships": {
+        "characters": [
+          11
+        ]
+      },
+      "links": {
+        "self": "/videos/21",
+        "youtube": "https://www.youtube.com/watch?v=CNtX5dnDIeY"
+      }
+    },
+    {
+      "id": 22,
+      "type": "video",
+      "attributes": {
+        "title": "Rocket Chococat Part 2 | Hello Kitty and Friends Supercute Adventures S14 EP4",
+        "youtubeId": "muiVy5suMJA",
+        "url": "https://www.youtube.com/watch?v=muiVy5suMJA",
+        "embedUrl": "https://www.youtube.com/embed/muiVy5suMJA",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:55",
+        "thumbnail": "https://i.ytimg.com/vi/muiVy5suMJA/hqdefault.jpg",
+        "characterName": "Chococat",
+        "characterDescription": "Gato curioso y aficionado a la tecnología. Sus bigotes funcionan como antenas y siempre está construyendo artefactos nuevos.",
+        "relevance": "Continuación de la aventura tecnológica espacial con los artefactos de Chococat."
+      },
+      "relationships": {
+        "characters": [
+          11
+        ]
+      },
+      "links": {
+        "self": "/videos/22",
+        "youtube": "https://www.youtube.com/watch?v=muiVy5suMJA"
+      }
+    },
+    {
+      "id": 23,
+      "type": "video",
+      "attributes": {
+        "title": "Badtz-maru’s Sweet Beats | Hello Kitty and Friends Supercute Adventures S3 EP 8",
+        "youtubeId": "DSEGa6El0L0",
+        "url": "https://www.youtube.com/watch?v=DSEGa6El0L0",
+        "embedUrl": "https://www.youtube.com/embed/DSEGa6El0L0",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:54",
+        "thumbnail": "https://i.ytimg.com/vi/DSEGa6El0L0/hqdefault.jpg",
+        "characterName": "Badtz-Maru",
+        "characterDescription": "Pingüino travieso y de actitud rebelde. Le gustan los videojuegos, el baloncesto y hacer bromas a sus amigos.",
+        "relevance": "Refleja la actitud traviesa y rebelde de Badtz-Maru haciendo de las suyas con sus amigos."
+      },
+      "relationships": {
+        "characters": [
+          12
+        ]
+      },
+      "links": {
+        "self": "/videos/23",
+        "youtube": "https://www.youtube.com/watch?v=DSEGa6El0L0"
+      }
+    },
+    {
+      "id": 24,
+      "type": "video",
+      "attributes": {
+        "title": "Badtz-maru Top Episodes Compilation | Hello Kitty and Friends Supercute Adventures Compilations",
+        "youtubeId": "aHgTRHOiSUs",
+        "url": "https://www.youtube.com/watch?v=aHgTRHOiSUs",
+        "embedUrl": "https://www.youtube.com/embed/aHgTRHOiSUs",
+        "channel": "Hello Kitty and Friends",
+        "duration": "10:50",
+        "thumbnail": "https://i.ytimg.com/vi/aHgTRHOiSUs/hqdefault.jpg",
+        "characterName": "Badtz-Maru",
+        "characterDescription": "Pingüino travieso y de actitud rebelde. Le gustan los videojuegos, el baloncesto y hacer bromas a sus amigos.",
+        "relevance": "Compilación de episodios con las bromas y ocurrencias de Badtz-Maru."
+      },
+      "relationships": {
+        "characters": [
+          12
+        ]
+      },
+      "links": {
+        "self": "/videos/24",
+        "youtube": "https://www.youtube.com/watch?v=aHgTRHOiSUs"
+      }
+    },
+    {
+      "id": 25,
+      "type": "video",
+      "attributes": {
+        "title": "Hello Kitty y LittleTwinStars - Estrellas | El Mundo de Hello Kitty - 3T (Especial 45 Años)",
+        "youtubeId": "sggBw6YYfDU",
+        "url": "https://www.youtube.com/watch?v=sggBw6YYfDU",
+        "embedUrl": "https://www.youtube.com/embed/sggBw6YYfDU",
+        "channel": "Hello Kitty y Amigos Latinoamérica",
+        "duration": "1:38",
+        "thumbnail": "https://i.ytimg.com/vi/sggBw6YYfDU/hqdefault.jpg",
+        "characterName": "Kiki",
+        "characterDescription": "Uno de los Gemelos Estrella. Viaja en una nube con su hermana Lala y reparte sueños por todo el mundo.",
+        "relevance": "Corto de Kiki y Lala viajando entre estrellas y nubes."
+      },
+      "relationships": {
+        "characters": [
+          13
+        ]
+      },
+      "links": {
+        "self": "/videos/25",
+        "youtube": "https://www.youtube.com/watch?v=sggBw6YYfDU"
+      }
+    },
+    {
+      "id": 26,
+      "type": "video",
+      "attributes": {
+        "title": "Conoce a Little Twin Stars y ¡Tuxedosam! - Conociendo a los personajes de Sanrio #3",
+        "youtubeId": "FUwXOM54CK0",
+        "url": "https://www.youtube.com/watch?v=FUwXOM54CK0",
+        "embedUrl": "https://www.youtube.com/embed/FUwXOM54CK0",
+        "channel": "Vanessa Waffle",
+        "duration": "15:20",
+        "thumbnail": "https://i.ytimg.com/vi/FUwXOM54CK0/hqdefault.jpg",
+        "characterName": "Kiki",
+        "characterDescription": "Uno de los Gemelos Estrella. Viaja en una nube con su hermana Lala y reparte sueños por todo el mundo.",
+        "relevance": "Presentación de la historia de los Gemelos Estrella Kiki y Lala."
+      },
+      "relationships": {
+        "characters": [
+          13
+        ]
+      },
+      "links": {
+        "self": "/videos/26",
+        "youtube": "https://www.youtube.com/watch?v=FUwXOM54CK0"
+      }
+    },
+    {
+      "id": 27,
+      "type": "video",
+      "attributes": {
+        "title": "Ultimate LITTLE TWIN STARS Explainer — Meet Sanrio's Kiki and Lala!",
+        "youtubeId": "QO9PcolxNR8",
+        "url": "https://www.youtube.com/watch?v=QO9PcolxNR8",
+        "embedUrl": "https://www.youtube.com/embed/QO9PcolxNR8",
+        "channel": "Blippo",
+        "duration": "9:44",
+        "thumbnail": "https://i.ytimg.com/vi/QO9PcolxNR8/hqdefault.jpg",
+        "characterName": "Lala",
+        "characterDescription": "Hermana de Kiki y la otra mitad de los Gemelos Estrella. Es dulce, soñadora y adora dibujar en el cielo.",
+        "relevance": "Guía sobre la historia soñadora de Lala y su hermano Kiki en Little Twin Stars."
+      },
+      "relationships": {
+        "characters": [
+          14
+        ]
+      },
+      "links": {
+        "self": "/videos/27",
+        "youtube": "https://www.youtube.com/watch?v=QO9PcolxNR8"
+      }
+    },
+    {
+      "id": 28,
+      "type": "video",
+      "attributes": {
+        "title": "Little Twin Stars - Ep 2 (subbed)",
+        "youtubeId": "NnmBCI9ox68",
+        "url": "https://www.youtube.com/watch?v=NnmBCI9ox68",
+        "embedUrl": "https://www.youtube.com/embed/NnmBCI9ox68",
+        "channel": "Syèl",
+        "duration": "30:16",
+        "thumbnail": "https://i.ytimg.com/vi/NnmBCI9ox68/hqdefault.jpg",
+        "characterName": "Lala",
+        "characterDescription": "Hermana de Kiki y la otra mitad de los Gemelos Estrella. Es dulce, soñadora y adora dibujar en el cielo.",
+        "relevance": "Episodio animado de los Gemelos Estrella lleno de fantasía celestial."
+      },
+      "relationships": {
+        "characters": [
+          14
+        ]
+      },
+      "links": {
+        "self": "/videos/28",
+        "youtube": "https://www.youtube.com/watch?v=NnmBCI9ox68"
+      }
+    },
+    {
+      "id": 29,
+      "type": "video",
+      "attributes": {
+        "title": "Pekkle Explained — Ultimate Sanrio Character Guide!",
+        "youtubeId": "xLrbtUkxypk",
+        "url": "https://www.youtube.com/watch?v=xLrbtUkxypk",
+        "embedUrl": "https://www.youtube.com/embed/xLrbtUkxypk",
+        "channel": "Blippo",
+        "duration": "9:18",
+        "thumbnail": "https://i.ytimg.com/vi/xLrbtUkxypk/hqdefault.jpg",
+        "characterName": "Pekkle",
+        "characterDescription": "Pato alegre y talentoso que siempre está de buen humor. Le encanta cantar y bailar con sus amigos.",
+        "relevance": "Presenta al alegre pato Pekkle, su historia y su gusto por cantar y bailar."
+      },
+      "relationships": {
+        "characters": [
+          15
+        ]
+      },
+      "links": {
+        "self": "/videos/29",
+        "youtube": "https://www.youtube.com/watch?v=xLrbtUkxypk"
+      }
+    },
+    {
+      "id": 30,
+      "type": "video",
+      "attributes": {
+        "title": "Pekkle - The Great Swimming Race YTV English Dub Part 1/2",
+        "youtubeId": "R05W9umNes8",
+        "url": "https://www.youtube.com/watch?v=R05W9umNes8",
+        "embedUrl": "https://www.youtube.com/embed/R05W9umNes8",
+        "channel": "pipesmokingfrogcapt",
+        "duration": "14:31",
+        "thumbnail": "https://i.ytimg.com/vi/R05W9umNes8/hqdefault.jpg",
+        "characterName": "Pekkle",
+        "characterDescription": "Pato alegre y talentoso que siempre está de buen humor. Le encanta cantar y bailar con sus amigos.",
+        "relevance": "Episodio animado clásico protagonizado por Pekkle con sus amigos."
+      },
+      "relationships": {
+        "characters": [
+          15
+        ]
+      },
+      "links": {
+        "self": "/videos/30",
+        "youtube": "https://www.youtube.com/watch?v=R05W9umNes8"
+      }
+    },
+    {
+      "id": 31,
+      "type": "video",
+      "attributes": {
+        "title": "Hangyodon's Fortunes | Hello Kitty and Friends Supercute Adventures S14 EP8",
+        "youtubeId": "BKpUTlacDDs",
+        "url": "https://www.youtube.com/watch?v=BKpUTlacDDs",
+        "embedUrl": "https://www.youtube.com/embed/BKpUTlacDDs",
+        "channel": "Hello Kitty and Friends",
+        "duration": "3:49",
+        "thumbnail": "https://i.ytimg.com/vi/BKpUTlacDDs/hqdefault.jpg",
+        "characterName": "Hangyodon",
+        "characterDescription": "Pez bromista que vive bajo el mar. Es un gran humorista, aunque sus intentos de ligar suelen terminar en risas.",
+        "relevance": "Muestra el lado cómico y divertido de Hangyodon junto a Hello Kitty y sus amigos."
+      },
+      "relationships": {
+        "characters": [
+          16
+        ]
+      },
+      "links": {
+        "self": "/videos/31",
+        "youtube": "https://www.youtube.com/watch?v=BKpUTlacDDs"
+      }
+    },
+    {
+      "id": 32,
+      "type": "video",
+      "attributes": {
+        "title": "Conoce a Hangyodon - Conociendo a los Personajes de Sanrio #10",
+        "youtubeId": "6-IrvnUEEy0",
+        "url": "https://www.youtube.com/watch?v=6-IrvnUEEy0",
+        "embedUrl": "https://www.youtube.com/embed/6-IrvnUEEy0",
+        "channel": "Vanessa Waffle",
+        "duration": "9:16",
+        "thumbnail": "https://i.ytimg.com/vi/6-IrvnUEEy0/hqdefault.jpg",
+        "characterName": "Hangyodon",
+        "characterDescription": "Pez bromista que vive bajo el mar. Es un gran humorista, aunque sus intentos de ligar suelen terminar en risas.",
+        "relevance": "Reseña sobre el pez humorista Hangyodon y su vida bajo el mar."
+      },
+      "relationships": {
+        "characters": [
+          16
+        ]
+      },
+      "links": {
+        "self": "/videos/32",
+        "youtube": "https://www.youtube.com/watch?v=6-IrvnUEEy0"
+      }
+    },
+    {
+      "id": 33,
+      "type": "video",
+      "attributes": {
+        "title": "Charmmy Kitty ~ Fairy Kitty and magical key necklace (full movie)",
+        "youtubeId": "cxsl9tVouLs",
+        "url": "https://www.youtube.com/watch?v=cxsl9tVouLs",
+        "embedUrl": "https://www.youtube.com/embed/cxsl9tVouLs",
+        "channel": "SanrioFan",
+        "duration": "31:06",
+        "thumbnail": "https://i.ytimg.com/vi/cxsl9tVouLs/hqdefault.jpg",
+        "characterName": "Charmmy Kitty",
+        "characterDescription": "La querida mascota de Hello Kitty. Es una gata blanca y mimosa que duerme en una cuna acolchada y adora las joyas.",
+        "relevance": "Película de Charmmy Kitty vinculada a su gusto por los collares y las joyas."
+      },
+      "relationships": {
+        "characters": [
+          17
+        ]
+      },
+      "links": {
+        "self": "/videos/33",
+        "youtube": "https://www.youtube.com/watch?v=cxsl9tVouLs"
+      }
+    },
+    {
+      "id": 34,
+      "type": "video",
+      "attributes": {
+        "title": "Charmmy Kitty in Wonderland",
+        "youtubeId": "HaJqB6W6ODs",
+        "url": "https://www.youtube.com/watch?v=HaJqB6W6ODs",
+        "embedUrl": "https://www.youtube.com/embed/HaJqB6W6ODs",
+        "channel": "MrCinnamorollSanrio",
+        "duration": "6:38",
+        "thumbnail": "https://i.ytimg.com/vi/HaJqB6W6ODs/hqdefault.jpg",
+        "characterName": "Charmmy Kitty",
+        "characterDescription": "La querida mascota de Hello Kitty. Es una gata blanca y mimosa que duerme en una cuna acolchada y adora las joyas.",
+        "relevance": "Historia animada protagonizada por la mimosa gata blanca Charmmy Kitty."
+      },
+      "relationships": {
+        "characters": [
+          17
+        ]
+      },
+      "links": {
+        "self": "/videos/34",
+        "youtube": "https://www.youtube.com/watch?v=HaJqB6W6ODs"
+      }
+    },
+    {
+      "id": 35,
+      "type": "video",
+      "attributes": {
+        "title": "Melody from the Sky | Cinnamoroll Animation",
+        "youtubeId": "IwTLdQNZvcM",
+        "url": "https://www.youtube.com/watch?v=IwTLdQNZvcM",
+        "embedUrl": "https://www.youtube.com/embed/IwTLdQNZvcM",
+        "channel": "Hello Kitty and Friends",
+        "duration": "8:30",
+        "thumbnail": "https://i.ytimg.com/vi/IwTLdQNZvcM/hqdefault.jpg",
+        "characterName": "Mocha",
+        "characterDescription": "Dueño del Café Cinnamon y mentor de Cinnamoroll. Es amable, trabajador y prepara los mejores pasteles del pueblo.",
+        "relevance": "Animación del universo Café Cinnamon donde Mocha acompaña y guía a Cinnamoroll."
+      },
+      "relationships": {
+        "characters": [
+          18
+        ]
+      },
+      "links": {
+        "self": "/videos/35",
+        "youtube": "https://www.youtube.com/watch?v=IwTLdQNZvcM"
+      }
+    },
+    {
+      "id": 36,
+      "type": "video",
+      "attributes": {
+        "title": "CINNAMOROLL: La Película | Doblaje Español Latino (fandub) | Chao Dubs",
+        "youtubeId": "I5r4zW7RDeY",
+        "url": "https://www.youtube.com/watch?v=I5r4zW7RDeY",
+        "embedUrl": "https://www.youtube.com/embed/I5r4zW7RDeY",
+        "channel": "Chao Dubs",
+        "duration": "42:22",
+        "thumbnail": "https://i.ytimg.com/vi/I5r4zW7RDeY/hqdefault.jpg",
+        "characterName": "Mocha",
+        "characterDescription": "Dueño del Café Cinnamon y mentor de Cinnamoroll. Es amable, trabajador y prepara los mejores pasteles del pueblo.",
+        "relevance": "Película de Cinnamoroll en español ambientada en el Café Cinnamon y sus amigos."
+      },
+      "relationships": {
+        "characters": [
+          18
+        ]
+      },
+      "links": {
+        "self": "/videos/36",
+        "youtube": "https://www.youtube.com/watch?v=I5r4zW7RDeY"
+      }
+    },
+    {
+      "id": 37,
+      "type": "video",
+      "attributes": {
+        "title": "Our Special Recipe | Cinnamoroll Animation",
+        "youtubeId": "Evnam6VZZtA",
+        "url": "https://www.youtube.com/watch?v=Evnam6VZZtA",
+        "embedUrl": "https://www.youtube.com/embed/Evnam6VZZtA",
+        "channel": "Hello Kitty and Friends",
+        "duration": "8:26",
+        "thumbnail": "https://i.ytimg.com/vi/Evnam6VZZtA/hqdefault.jpg",
+        "characterName": "Chiffon",
+        "characterDescription": "Amiga de Cinnamoroll y experta en repostería. Siempre lleva una cesta de galletas recién horneadas.",
+        "relevance": "Animación del Café Cinnamon enfocada en recetas especiales y repostería junto a Chiffon."
+      },
+      "relationships": {
+        "characters": [
+          19
+        ]
+      },
+      "links": {
+        "self": "/videos/37",
+        "youtube": "https://www.youtube.com/watch?v=Evnam6VZZtA"
+      }
+    },
+    {
+      "id": 38,
+      "type": "video",
+      "attributes": {
+        "title": "Chiffon (from Cinnamoroll) - Orange Carnival (English Subtitles)",
+        "youtubeId": "QZ2igcPWRzo",
+        "url": "https://www.youtube.com/watch?v=QZ2igcPWRzo",
+        "embedUrl": "https://www.youtube.com/embed/QZ2igcPWRzo",
+        "channel": "Dylan Hong",
+        "duration": "3:37",
+        "thumbnail": "https://i.ytimg.com/vi/QZ2igcPWRzo/hqdefault.jpg",
+        "characterName": "Chiffon",
+        "characterDescription": "Amiga de Cinnamoroll y experta en repostería. Siempre lleva una cesta de galletas recién horneadas.",
+        "relevance": "Video musical temático dedicado a Chiffon, amiga de Cinnamoroll."
+      },
+      "relationships": {
+        "characters": [
+          19
+        ]
+      },
+      "links": {
+        "self": "/videos/38",
+        "youtube": "https://www.youtube.com/watch?v=QZ2igcPWRzo"
+      }
+    },
+    {
+      "id": 39,
+      "type": "video",
+      "attributes": {
+        "title": "Espresso's Blanket | Cinnamoroll Stop Motion Animation",
+        "youtubeId": "ge_Hq-ojuIw",
+        "url": "https://www.youtube.com/watch?v=ge_Hq-ojuIw",
+        "embedUrl": "https://www.youtube.com/embed/ge_Hq-ojuIw",
+        "channel": "Hello Kitty and Friends",
+        "duration": "4:16",
+        "thumbnail": "https://i.ytimg.com/vi/ge_Hq-ojuIw/hqdefault.jpg",
+        "characterName": "Espresso",
+        "characterDescription": "Amigo mayor de Cinnamoroll. Es un músico relajado que toca la guitarra en la plaza del pueblo.",
+        "relevance": "Corto animado protagonizado por Espresso en el mundo tranquilo de Cinnamoroll."
+      },
+      "relationships": {
+        "characters": [
+          20
+        ]
+      },
+      "links": {
+        "self": "/videos/39",
+        "youtube": "https://www.youtube.com/watch?v=ge_Hq-ojuIw"
+      }
+    },
+    {
+      "id": 40,
+      "type": "video",
+      "attributes": {
+        "title": "Cinnamoroll’s Cafe-Lofi ASMR | Hello Kitty Lo-Fi Music ASMR",
+        "youtubeId": "LgrEkvcKMhc",
+        "url": "https://www.youtube.com/watch?v=LgrEkvcKMhc",
+        "embedUrl": "https://www.youtube.com/embed/LgrEkvcKMhc",
+        "channel": "Hello Kitty and Friends",
+        "duration": "15:13",
+        "thumbnail": "https://i.ytimg.com/vi/LgrEkvcKMhc/hqdefault.jpg",
+        "characterName": "Espresso",
+        "characterDescription": "Amigo mayor de Cinnamoroll. Es un músico relajado que toca la guitarra en la plaza del pueblo.",
+        "relevance": "Sesión de música lo-fi relajante ambientada en el Café Cinnamon."
+      },
+      "relationships": {
+        "characters": [
+          20
+        ]
+      },
+      "links": {
+        "self": "/videos/40",
+        "youtube": "https://www.youtube.com/watch?v=LgrEkvcKMhc"
+      }
+    },
+    {
+      "id": 41,
+      "type": "video",
+      "attributes": {
+        "title": "COROCOROKURIRIN Explained — Full Sanrio Character Guide!",
+        "youtubeId": "6jGFk4rWRik",
+        "url": "https://www.youtube.com/watch?v=6jGFk4rWRik",
+        "embedUrl": "https://www.youtube.com/embed/6jGFk4rWRik",
+        "channel": "Blippo",
+        "duration": "9:05",
+        "thumbnail": "https://i.ytimg.com/vi/6jGFk4rWRik/hqdefault.jpg",
+        "characterName": "Corocorokuririn",
+        "characterDescription": "Pequeño hámster curioso al que le encanta rodar cuesta abajo y descubrir nuevos lugares.",
+        "relevance": "Guía completa sobre el pequeño hámster explorador Corocorokuririn."
+      },
+      "relationships": {
+        "characters": [
+          21
+        ]
+      },
+      "links": {
+        "self": "/videos/41",
+        "youtube": "https://www.youtube.com/watch?v=6jGFk4rWRik"
+      }
+    },
+    {
+      "id": 42,
+      "type": "video",
+      "attributes": {
+        "title": "The Country Mouse and the City Mouse - Koro Koro Kuririn Sanrio Fairy Tale Animation Theatre",
+        "youtubeId": "oCj_oZxmXAE",
+        "url": "https://www.youtube.com/watch?v=oCj_oZxmXAE",
+        "embedUrl": "https://www.youtube.com/embed/oCj_oZxmXAE",
+        "channel": "mymonkichilife",
+        "duration": "7:01",
+        "thumbnail": "https://i.ytimg.com/vi/oCj_oZxmXAE/hqdefault.jpg",
+        "characterName": "Corocorokuririn",
+        "characterDescription": "Pequeño hámster curioso al que le encanta rodar cuesta abajo y descubrir nuevos lugares.",
+        "relevance": "Cuento animado protagonizado por Corocorokuririn descubriendo nuevos lugares."
+      },
+      "relationships": {
+        "characters": [
+          21
+        ]
+      },
+      "links": {
+        "self": "/videos/42",
+        "youtube": "https://www.youtube.com/watch?v=oCj_oZxmXAE"
+      }
+    },
+    {
+      "id": 43,
+      "type": "video",
+      "attributes": {
+        "title": "How to Draw Spottie Dottie | Hello Kitty Crafts",
+        "youtubeId": "nfImHlmP6ZA",
+        "url": "https://www.youtube.com/watch?v=nfImHlmP6ZA",
+        "embedUrl": "https://www.youtube.com/embed/nfImHlmP6ZA",
+        "channel": "Hello Kitty and Friends",
+        "duration": "6:01",
+        "thumbnail": "https://i.ytimg.com/vi/nfImHlmP6ZA/hqdefault.jpg",
+        "characterName": "Spottie Dottie",
+        "characterDescription": "Dinosaurio amable y curioso que quiere saberlo todo sobre el mundo moderno.",
+        "relevance": "Tutorial oficial de Hello Kitty and Friends dedicado al personaje Spottie Dottie."
+      },
+      "relationships": {
+        "characters": [
+          22
+        ]
+      },
+      "links": {
+        "self": "/videos/43",
+        "youtube": "https://www.youtube.com/watch?v=nfImHlmP6ZA"
+      }
+    },
+    {
+      "id": 44,
+      "type": "video",
+      "attributes": {
+        "title": "Sanrio Character Origins #40 - Spottie Dottie",
+        "youtubeId": "gHxQnw0NVkc",
+        "url": "https://www.youtube.com/watch?v=gHxQnw0NVkc",
+        "embedUrl": "https://www.youtube.com/embed/gHxQnw0NVkc",
+        "channel": "Miguel Sanchez",
+        "duration": "3:52",
+        "thumbnail": "https://i.ytimg.com/vi/gHxQnw0NVkc/hqdefault.jpg",
+        "characterName": "Spottie Dottie",
+        "characterDescription": "Dinosaurio amable y curioso que quiere saberlo todo sobre el mundo moderno.",
+        "relevance": "Video sobre los orígenes y curiosidades del personaje Spottie Dottie de Sanrio."
+      },
+      "relationships": {
+        "characters": [
+          22
+        ]
+      },
+      "links": {
+        "self": "/videos/44",
+        "youtube": "https://www.youtube.com/watch?v=gHxQnw0NVkc"
+      }
+    },
+    {
+      "id": 45,
+      "type": "video",
+      "attributes": {
+        "title": "Conoce a Patty y Jimmy - Conociendo a los personajes de Sanrio #15",
+        "youtubeId": "1gKTedgj0V0",
+        "url": "https://www.youtube.com/watch?v=1gKTedgj0V0",
+        "embedUrl": "https://www.youtube.com/embed/1gKTedgj0V0",
+        "channel": "Vanessa Waffle",
+        "duration": "7:13",
+        "thumbnail": "https://i.ytimg.com/vi/1gKTedgj0V0/hqdefault.jpg",
+        "characterName": "Patty",
+        "characterDescription": "Amiga de Jimmy. Es una coneja dulce y optimista que siempre ve el lado positivo de las cosas.",
+        "relevance": "Video informativo sobre Patty y su amistad inseparable con Jimmy."
+      },
+      "relationships": {
+        "characters": [
+          23
+        ]
+      },
+      "links": {
+        "self": "/videos/45",
+        "youtube": "https://www.youtube.com/watch?v=1gKTedgj0V0"
+      }
+    },
+    {
+      "id": 46,
+      "type": "video",
+      "attributes": {
+        "title": "Sanrio Character Origins #4 - Patty & Jimmy",
+        "youtubeId": "fi3-7nDoYio",
+        "url": "https://www.youtube.com/watch?v=fi3-7nDoYio",
+        "embedUrl": "https://www.youtube.com/embed/fi3-7nDoYio",
+        "channel": "Miguel Sanchez",
+        "duration": "3:18",
+        "thumbnail": "https://i.ytimg.com/vi/fi3-7nDoYio/hqdefault.jpg",
+        "characterName": "Patty",
+        "characterDescription": "Amiga de Jimmy. Es una coneja dulce y optimista que siempre ve el lado positivo de las cosas.",
+        "relevance": "Historia y orígenes clásicos de Patty y Jimmy en Sanrio."
+      },
+      "relationships": {
+        "characters": [
+          23
+        ]
+      },
+      "links": {
+        "self": "/videos/46",
+        "youtube": "https://www.youtube.com/watch?v=fi3-7nDoYio"
+      }
+    },
+    {
+      "id": 47,
+      "type": "video",
+      "attributes": {
+        "title": "Patty & Jimmy - You're a Superstar ending scene/Patty & Jimmy play baseball",
+        "youtubeId": "8a24cqLMUYA",
+        "url": "https://www.youtube.com/watch?v=8a24cqLMUYA",
+        "embedUrl": "https://www.youtube.com/embed/8a24cqLMUYA",
+        "channel": "Eva Corzo",
+        "duration": "1:22",
+        "thumbnail": "https://i.ytimg.com/vi/8a24cqLMUYA/hqdefault.jpg",
+        "characterName": "Jimmy",
+        "characterDescription": "Mejor amigo de Patty. Es un oso curioso y algo torpe que siempre termina metiéndose en situaciones divertidas.",
+        "relevance": "Escena animada divertida de Jimmy jugando béisbol junto a Patty."
+      },
+      "relationships": {
+        "characters": [
+          24
+        ]
+      },
+      "links": {
+        "self": "/videos/47",
+        "youtube": "https://www.youtube.com/watch?v=8a24cqLMUYA"
+      }
+    },
+    {
+      "id": 48,
+      "type": "video",
+      "attributes": {
+        "title": "Conoce a Patty y Jimmy - Conociendo a los personajes de Sanrio #15",
+        "youtubeId": "1gKTedgj0V0",
+        "url": "https://www.youtube.com/watch?v=1gKTedgj0V0",
+        "embedUrl": "https://www.youtube.com/embed/1gKTedgj0V0",
+        "channel": "Vanessa Waffle",
+        "duration": "7:13",
+        "thumbnail": "https://i.ytimg.com/vi/1gKTedgj0V0/hqdefault.jpg",
+        "characterName": "Jimmy",
+        "characterDescription": "Mejor amigo de Patty. Es un oso curioso y algo torpe que siempre termina metiéndose en situaciones divertidas.",
+        "relevance": "Repaso por la personalidad y aventuras de Jimmy junto a su mejor amiga Patty."
+      },
+      "relationships": {
+        "characters": [
+          24
+        ]
+      },
+      "links": {
+        "self": "/videos/48",
+        "youtube": "https://www.youtube.com/watch?v=1gKTedgj0V0"
+      }
+    }
+  ]
+}

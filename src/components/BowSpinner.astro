@@ -1,0 +1,163 @@
+---
+interface Props {
+	size?: number;
+	label?: string;
+	showLabel?: boolean;
+	className?: string;
+}
+
+const {
+	size = 72,
+	label = 'Cargando...',
+	showLabel = true,
+	className = '',
+} = Astro.props;
+---
+
+<div
+	class={`bow-spinner ${className}`.trim()}
+	role="status"
+	aria-live="polite"
+	style={`--spinner-size: ${size}px;`}
+>
+	<div class="bow-spinner__ring" aria-hidden="true">
+		<svg
+			class="bow-spinner__svg"
+			viewBox="0 0 120 100"
+			width={size}
+			height={Math.round((size * 100) / 120)}
+			fill="none"
+			xmlns="http://www.w3.org/2000/svg"
+		>
+			<!-- Lazo izquierdo -->
+			<path
+				d="M54 45 C42 18, 10 18, 12 50 C14 80, 42 80, 54 55 Z"
+				fill="#e60023"
+				stroke="#1f1f1f"
+				stroke-width="5"
+				stroke-linejoin="round"
+			/>
+			<!-- Lazo derecho -->
+			<path
+				d="M66 45 C78 18, 110 18, 108 50 C106 80, 78 80, 66 55 Z"
+				fill="#e60023"
+				stroke="#1f1f1f"
+				stroke-width="5"
+				stroke-linejoin="round"
+			/>
+			<!-- Pliegues interiores -->
+			<path
+				d="M27 42 C36 45, 42 48, 46 50 C42 52, 36 55, 27 58"
+				stroke="#1f1f1f"
+				stroke-width="4"
+				stroke-linecap="round"
+				stroke-linejoin="round"
+			/>
+			<path
+				d="M93 42 C84 45, 78 48, 74 50 C78 52, 84 55, 93 58"
+				stroke="#1f1f1f"
+				stroke-width="4"
+				stroke-linecap="round"
+				stroke-linejoin="round"
+			/>
+			<!-- Brillos suaves -->
+			<ellipse cx="29" cy="34" rx="6" ry="3.5" transform="rotate(-18 29 34)" fill="#ff6b81" />
+			<ellipse cx="91" cy="34" rx="6" ry="3.5" transform="rotate(18 91 34)" fill="#ff6b81" />
+			<!-- Nudo central redondeado -->
+			<ellipse
+				cx="60"
+				cy="50"
+				rx="13.5"
+				ry="12.5"
+				fill="#e60023"
+				stroke="#1f1f1f"
+				stroke-width="5"
+			/>
+			<ellipse cx="56" cy="45" rx="4" ry="2.5" transform="rotate(-20 56 45)" fill="#ff6b81" />
+		</svg>
+	</div>
+
+	{showLabel ? (
+		<span class="bow-spinner__label">{label}</span>
+	) : (
+		<span class="sr-only">{label}</span>
+	)}
+</div>
+
+<style>
+	.bow-spinner {
+		display: inline-flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 0.65rem;
+	}
+
+	.bow-spinner__ring {
+		position: relative;
+		display: grid;
+		place-items: center;
+		width: calc(var(--spinner-size) + 22px);
+		height: calc(var(--spinner-size) + 22px);
+		border-radius: 50%;
+		border: 3px solid rgba(230, 0, 35, 0.16);
+		border-top-color: #e60023;
+		border-right-color: #ff6b81;
+		background: rgba(255, 255, 255, 0.92);
+		box-shadow: 0 8px 22px rgba(230, 0, 35, 0.16);
+		animation: anillo-lazo 1s linear infinite;
+	}
+
+	.bow-spinner__svg {
+		display: block;
+		width: var(--spinner-size);
+		height: auto;
+		animation: giro-lazo 1.6s ease-in-out infinite;
+		transform-origin: center;
+	}
+
+	.bow-spinner__label {
+		font-family: 'Fredoka', 'Trebuchet MS', sans-serif;
+		font-size: 0.95rem;
+		font-weight: 600;
+		color: #e60023;
+		letter-spacing: 0.01em;
+	}
+
+	.sr-only {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		padding: 0;
+		margin: -1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+		border: 0;
+	}
+
+	@keyframes anillo-lazo {
+		to {
+			transform: rotate(360deg);
+		}
+	}
+
+	@keyframes giro-lazo {
+		0% {
+			transform: rotate(-360deg) scale(0.95);
+		}
+		50% {
+			transform: rotate(-180deg) scale(1.06);
+		}
+		100% {
+			transform: rotate(0deg) scale(0.95);
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.bow-spinner__ring,
+		.bow-spinner__svg {
+			animation: none;
+		}
+	}
+</style>

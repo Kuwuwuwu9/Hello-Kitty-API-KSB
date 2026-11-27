@@ -21,6 +21,11 @@
       "file": "locations.json",
       "type": "location",
       "total": 20
+    },
+    "videos": {
+      "file": "videos.json",
+      "type": "video",
+      "total": 48
     }
   },
   "images": {

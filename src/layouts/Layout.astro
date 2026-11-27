@@ -1,4 +1,5 @@
 ---
+import BowSpinner from '../components/BowSpinner.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 ---
@@ -12,11 +13,56 @@ import Header from '../components/Header.astro';
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
 		<title>Astro Basics</title>
+		<noscript>
+			<style>
+				#page-loader {
+					display: none !important;
+				}
+			</style>
+		</noscript>
 	</head>
 	<body>
+		<div class="page-loader" id="page-loader">
+			<BowSpinner size={84} label="Cargando Hello Kitty and Friends..." />
+		</div>
 		<Header />
-		<slot />
+		<main class="contenido-principal">
+			<slot />
+		</main>
 		<Footer />
+
+		<script>
+			const header = document.querySelector<HTMLElement>('.site-header');
+			const updateHeaderHeight = () => {
+				if (!header) return;
+				document.documentElement.style.setProperty(
+					'--header-height',
+					`${header.offsetHeight}px`
+				);
+			};
+
+			updateHeaderHeight();
+			if (header && 'ResizeObserver' in window) {
+				new ResizeObserver(updateHeaderHeight).observe(header);
+			} else {
+				window.addEventListener('resize', updateHeaderHeight);
+			}
+			document.fonts?.ready.then(updateHeaderHeight);
+
+			const loader = document.getElementById('page-loader');
+			const hideLoader = () => {
+				if (!loader) return;
+				loader.classList.add('is-hidden');
+				window.setTimeout(() => loader.remove(), 400);
+			};
+
+			if (document.readyState === 'complete') {
+				window.setTimeout(hideLoader, 350);
+			} else {
+				window.addEventListener('load', () => window.setTimeout(hideLoader, 350), { once: true });
+				window.setTimeout(hideLoader, 2500);
+			}
+		</script>
 	</body>
 </html>
 
@@ -39,15 +85,35 @@ import Header from '../components/Header.astro';
 		font-display: swap;
 	}
 
+	@font-face {
+		font-family: 'Pacifico';
+		src: url('/fonts/pacifico-latin.woff2') format('woff2');
+		font-style: normal;
+		font-weight: 400;
+		font-display: swap;
+	}
+
 	html,
 	body {
 		margin: 0;
 		width: 100%;
+	}
+
+	html {
 		height: 100%;
+		scroll-padding-top: var(--header-height, 4.25rem);
 	}
 
 	body {
+		display: flex;
+		flex-direction: column;
+		min-height: 100%;
 		font-family: 'Nunito', 'Trebuchet MS', sans-serif;
+	}
+
+	.contenido-principal {
+		flex: 1;
+		margin-top: var(--header-height, 4.25rem);
 	}
 
 	h1,
@@ -60,5 +126,24 @@ import Header from '../components/Header.astro';
 	button,
 	summary {
 		font-family: 'Fredoka', 'Trebuchet MS', sans-serif;
+	}
+
+	.page-loader {
+		position: fixed;
+		inset: 0;
+		z-index: 9999;
+		display: grid;
+		place-items: center;
+		background: rgba(255, 240, 245, 0.94);
+		backdrop-filter: blur(4px);
+		transition:
+			opacity 0.35s ease,
+			visibility 0.35s ease;
+	}
+
+	.page-loader.is-hidden {
+		opacity: 0;
+		visibility: hidden;
+		pointer-events: none;
 	}
 </style>

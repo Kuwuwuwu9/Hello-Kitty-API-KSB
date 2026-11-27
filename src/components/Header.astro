@@ -3,14 +3,20 @@
 const links = [
 	{ href: '/', label: 'Inicio' },
 	{ href: '/#personajes', label: 'Personajes' },
-	{ href: '/api', label: 'API' },
+	{ href: '/#capitulos', label: 'Capítulos' },
 	{ href: '/acerca-de', label: 'Acerca de' },
 ];
 ---
 
 <header class="site-header">
 	<nav class="navbar" aria-label="Navegación principal">
-		<a class="brand" href="/">Hello Kitty API</a>
+		<a class="brand" href="/">
+			<span class="brand-main">
+				<span class="brand-name">Hello Kitty</span>
+				<span class="brand-tagline">and Friends</span>
+				<span class="brand-api">API</span>
+			</span>
+		</a>
 
 		<button
 			class="menu-toggle"
@@ -52,8 +58,11 @@ const links = [
 
 <style>
 	.site-header {
-		position: sticky;
+		position: fixed;
 		top: 0;
+		left: 0;
+		right: 0;
+		width: 100%;
 		z-index: 100;
 		background: #fff0f5;
 		border-bottom: 1px solid #f7c8d8;
@@ -70,10 +79,40 @@ const links = [
 	}
 
 	.brand {
-		color: #d6336c;
-		font-size: 1.25rem;
-		font-weight: 700;
+		display: inline-flex;
+		flex-direction: column;
+		line-height: 1.05;
 		text-decoration: none;
+		gap: 0.15rem;
+	}
+
+	.brand-main {
+		display: inline-flex;
+		align-items: baseline;
+		flex-wrap: wrap;
+		gap: 0.35rem;
+	}
+
+	.brand-name {
+		font-family: 'Pacifico', 'Fredoka', cursive;
+		font-size: 1.45rem;
+		font-weight: 400;
+		color: #e60023;
+	}
+
+	.brand-api {
+		font-family: 'Fredoka', 'Trebuchet MS', sans-serif;
+		font-size: 1rem;
+		font-weight: 700;
+		color: #1f1f1f;
+		letter-spacing: 0.04em;
+	}
+
+	.brand-tagline {
+		font-family: 'Pacifico', 'Fredoka', cursive;
+		font-size: 0.85rem;
+		font-weight: 400;
+		color: #e83e8c;
 	}
 
 	.nav-links {

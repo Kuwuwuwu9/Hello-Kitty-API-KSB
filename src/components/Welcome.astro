@@ -1,6 +1,6 @@
 ---
 // Imagen de bienvenida ubicada en public/images/
-const imagen = '/images/bienvenida-hellokitty.jpg';
+const imagen = '/images/fondo-hellokitty-gingham.jpg';
 ---
 
 <section class="inicio" id="inicio" aria-labelledby="bienvenida-titulo">
@@ -9,16 +9,23 @@ const imagen = '/images/bienvenida-hellokitty.jpg';
 		src={imagen}
 		alt=""
 		aria-hidden="true"
-		width="736"
-		height="736"
+		width="1024"
+		height="727"
 		fetchpriority="high"
 	/>
 	<div class="capa" aria-hidden="true"></div>
 
 	<div class="contenido">
-		<h1 id="bienvenida-titulo">Bienvenidos a la API de Hello Kitty and Friends</h1>
+		<h1 id="bienvenida-titulo">
+			<span class="saludo">Bienvenidos a</span>
+			<span class="titulo-marca">
+				<span class="titulo-kitty">Hello Kitty</span>
+				<span class="titulo-api">API</span>
+			</span>
+			<span class="frase-tematica">and Friends</span>
+		</h1>
 		<p>
-			Descubre los personajes, capítulos y lugares del universo Hello Kitty en un solo lugar.
+			Descubre sobre los personajes y los capítulos de Hello Kitty and Friends en un solo lugar.
 		</p>
 	</div>
 </section>
@@ -55,8 +62,8 @@ const imagen = '/images/bienvenida-hellokitty.jpg';
 		z-index: 1;
 		background: linear-gradient(
 			to bottom,
-			rgba(255, 240, 245, 0.45) 0%,
-			rgba(255, 255, 255, 0.8) 100%
+			rgba(255, 255, 255, 0.06) 0%,
+			rgba(255, 240, 245, 0.16) 100%
 		);
 	}
 
@@ -66,18 +73,56 @@ const imagen = '/images/bienvenida-hellokitty.jpg';
 		max-width: 760px;
 		padding: 2.5rem;
 		text-align: center;
-		background: rgba(255, 255, 255, 0.82);
-		border: 1px solid rgba(255, 255, 255, 0.9);
+		background: rgba(255, 255, 255, 0.88);
+		border: 1px solid rgba(255, 255, 255, 0.95);
 		border-radius: 20px;
-		box-shadow: 0 16px 40px rgba(214, 51, 108, 0.18);
+		box-shadow: 0 16px 40px rgba(214, 51, 108, 0.22);
 		backdrop-filter: blur(6px);
 	}
 
 	.contenido h1 {
 		margin: 0 0 1rem;
-		color: #d6336c;
-		font-size: clamp(2rem, 4vw, 3rem);
-		line-height: 1.2;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 0.2rem;
+		line-height: 1.15;
+	}
+
+	.saludo {
+		font-family: 'Fredoka', 'Trebuchet MS', sans-serif;
+		font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+		font-weight: 600;
+		color: #1f1f1f;
+	}
+
+	.titulo-marca {
+		display: inline-flex;
+		align-items: baseline;
+		justify-content: center;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+	}
+
+	.titulo-kitty {
+		font-family: 'Pacifico', 'Fredoka', cursive;
+		font-size: clamp(2.4rem, 5vw, 3.6rem);
+		font-weight: 400;
+		color: #e60023;
+	}
+
+	.titulo-api {
+		font-family: 'Fredoka', 'Trebuchet MS', sans-serif;
+		font-size: clamp(1.8rem, 3.6vw, 2.6rem);
+		font-weight: 700;
+		color: #1f1f1f;
+	}
+
+	.frase-tematica {
+		font-family: 'Pacifico', 'Fredoka', cursive;
+		font-size: clamp(1.5rem, 3vw, 2.2rem);
+		font-weight: 400;
+		color: #e83e8c;
 	}
 
 	.contenido p {

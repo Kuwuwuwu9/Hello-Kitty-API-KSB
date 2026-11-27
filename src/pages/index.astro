@@ -1,8 +1,10 @@
 ---
+import BowSpinner from '../components/BowSpinner.astro';
 import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
 import characters from '../data/characters.json';
 import episodes from '../data/episodes.json';
+import videos from '../data/videos.json';
 
 // Relaciona cada personaje con sus capítulos usando los IDs de `relationships`.
 const episodiosPorId = new Map(episodes.data.map((episodio) => [episodio.id, episodio]));
@@ -12,6 +14,15 @@ const personajes = characters.data.map((personaje) => ({
 		const episodio = episodiosPorId.get(id);
 		return episodio ? [episodio] : [];
 	}),
+}));
+
+// Relaciona cada video con el color principal del personaje asociado.
+const colorPorPersonajeId = new Map(
+	characters.data.map((personaje) => [personaje.id, personaje.attributes.colors.primary])
+);
+const capitulosVideo = videos.data.map((video) => ({
+	...video,
+	colorPersonaje: colorPorPersonajeId.get(video.relationships.characters[0]) ?? '#d6336c',
 }));
 ---
 
@@ -32,45 +43,51 @@ const personajes = characters.data.map((personaje) => ({
 				{
 					personajes.map((personaje) => (
 						<article
-							class="tarjeta"
+							class="tarjeta tarjeta-personaje"
 							style={`--color-personaje: ${personaje.attributes.colors.primary};`}
 						>
-							<div class="tarjeta-cabecera">
-								<img
-									class="retrato"
-									src={personaje.image.url}
-									alt={personaje.image.alt}
-									width="64"
-									height="64"
-									loading="lazy"
-								/>
-								<div>
+							<details class="personaje-acordeon">
+								<summary class="tarjeta-cabecera">
+									<img
+										class="retrato"
+										src={personaje.image.url}
+										alt={personaje.image.alt}
+										width="120"
+										height="120"
+										loading="lazy"
+									/>
 									<h3>{personaje.attributes.name}</h3>
-									<p class="nombre-completo">{personaje.attributes.fullName}</p>
+								</summary>
+
+								<div class="personaje-info">
+									<div class="personaje-meta">
+										<p class="nombre-completo">{personaje.attributes.fullName}</p>
+										<span class="especie">{personaje.attributes.species}</span>
+									</div>
+									<p class="descripcion">{personaje.attributes.description}</p>
+									<p class="detalles">
+										<strong>Cumpleaños:</strong> {personaje.attributes.birthday} ·
+										<strong>Seña:</strong> {personaje.attributes.signature}
+									</p>
+									<details class="capitulos">
+										<summary>Ver {personaje.capitulos.length} capítulos</summary>
+										<ol>
+											{personaje.capitulos.map((capitulo) => (
+												<li>
+													<strong>
+														T{capitulo.attributes.season} E{capitulo.attributes.number} ·
+														{capitulo.attributes.title}
+													</strong>
+													<span class="meta">
+														{capitulo.attributes.airDate} · {capitulo.attributes.durationMinutes}{' '}
+														min
+													</span>
+													<p>{capitulo.attributes.synopsis}</p>
+												</li>
+											))}
+										</ol>
+									</details>
 								</div>
-								<span class="especie">{personaje.attributes.species}</span>
-							</div>
-							<p class="descripcion">{personaje.attributes.description}</p>
-							<p class="detalles">
-								<strong>Cumpleaños:</strong> {personaje.attributes.birthday} ·
-								<strong>Seña:</strong> {personaje.attributes.signature}
-							</p>
-							<details class="capitulos">
-								<summary>Ver {personaje.capitulos.length} capítulos</summary>
-								<ol>
-									{personaje.capitulos.map((capitulo) => (
-										<li>
-											<strong>
-												T{capitulo.attributes.season} E{capitulo.attributes.number} ·
-												{capitulo.attributes.title}
-											</strong>
-											<span class="meta">
-												{capitulo.attributes.airDate} · {capitulo.attributes.durationMinutes} min
-											</span>
-											<p>{capitulo.attributes.synopsis}</p>
-										</li>
-									))}
-								</ol>
 							</details>
 						</article>
 					))
@@ -78,7 +95,118 @@ const personajes = characters.data.map((personaje) => ({
 			</div>
 		</div>
 	</section>
+
+	<section class="seccion-capitulos" id="capitulos" aria-labelledby="titulo-capitulos">
+		<div class="contenedor">
+			<header class="cabecera-seccion">
+				<h2 id="titulo-capitulos">Capítulos</h2>
+				<p>
+					{videos.meta.total} videos de YouTube seleccionados según la descripción de cada
+					personaje.
+				</p>
+			</header>
+
+			<div class="rejilla rejilla-videos">
+				{
+					capitulosVideo.map((video) => (
+						<article
+							class="tarjeta tarjeta-video"
+							style={`--color-personaje: ${video.colorPersonaje};`}
+						>
+							<div class="miniatura-contenedor">
+								<img
+									class="miniatura-video"
+									src={video.attributes.thumbnail}
+									alt={`Miniatura de ${video.attributes.title}`}
+									width="480"
+									height="360"
+									loading="lazy"
+								/>
+								{video.attributes.duration && (
+									<span class="duracion-video">{video.attributes.duration}</span>
+								)}
+							</div>
+
+							<div class="video-meta-superior">
+								<span class="especie">{video.attributes.characterName}</span>
+								<span class="canal-video">{video.attributes.channel}</span>
+							</div>
+
+							<h3 class="titulo-video">{video.attributes.title}</h3>
+							<p class="descripcion">{video.attributes.relevance}</p>
+
+							<div class="acciones-video">
+								<button
+									class="boton-reproducir"
+									type="button"
+									data-embed-url={video.attributes.embedUrl}
+									data-video-title={video.attributes.title}
+								>
+									Reproducir aquí
+								</button>
+								<a
+									class="enlace-youtube"
+									href={video.attributes.url}
+									target="_blank"
+									rel="noopener noreferrer"
+								>
+									Ver en YouTube
+								</a>
+							</div>
+						</article>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<template id="plantilla-bow-spinner">
+		<div class="video-cargando">
+			<BowSpinner size={52} label="Cargando video..." />
+		</div>
+	</template>
 </Layout>
+
+<script>
+	const plantillaSpinner = document.getElementById(
+		'plantilla-bow-spinner'
+	) as HTMLTemplateElement | null;
+
+	// Carga el reproductor de YouTube solo cuando el usuario solicita reproducir un capítulo.
+	document.querySelectorAll<HTMLButtonElement>('.boton-reproducir').forEach((boton) => {
+		boton.addEventListener('click', () => {
+			const card = boton.closest('.tarjeta-video');
+			const wrapper = card?.querySelector('.miniatura-contenedor');
+			const embedUrl = boton.dataset.embedUrl;
+			const title = boton.dataset.videoTitle || 'Video de YouTube';
+			if (!wrapper || !embedUrl || wrapper.querySelector('iframe')) return;
+
+			const spinnerOverlay = plantillaSpinner?.content.firstElementChild?.cloneNode(true) as
+				| HTMLElement
+				| undefined;
+
+			const iframe = document.createElement('iframe');
+			iframe.src = `${embedUrl}?autoplay=1`;
+			iframe.title = title;
+			iframe.allow =
+				'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+			iframe.allowFullscreen = true;
+			iframe.className = 'reproductor-video';
+
+			const removeSpinner = () => spinnerOverlay?.remove();
+			iframe.addEventListener('load', removeSpinner, { once: true });
+			window.setTimeout(removeSpinner, 4000);
+
+			if (spinnerOverlay) {
+				wrapper.replaceChildren(iframe, spinnerOverlay);
+			} else {
+				wrapper.replaceChildren(iframe);
+			}
+			boton.disabled = true;
+			boton.textContent = 'Reproduciendo';
+		});
+	});
+</script>
 
 <style>
 	.personajes {
@@ -115,6 +243,10 @@ const personajes = characters.data.map((personaje) => ({
 		gap: 1.25rem;
 	}
 
+	.personajes .rejilla {
+		align-items: start;
+	}
+
 	.tarjeta {
 		position: relative;
 		z-index: 1;
@@ -137,17 +269,45 @@ const personajes = characters.data.map((personaje) => ({
 
 	.tarjeta-cabecera {
 		display: flex;
+		flex-direction: column;
 		align-items: center;
-		gap: 0.75rem;
-		flex-wrap: wrap;
+		text-align: center;
+		gap: 0.65rem;
+		cursor: pointer;
+		list-style: none;
+	}
+
+	.tarjeta-cabecera::-webkit-details-marker {
+		display: none;
 	}
 
 	.retrato {
-		width: 64px;
-		height: 64px;
+		display: block;
+		width: 120px;
+		height: 120px;
+		margin: 0 auto;
+		padding: 0.35rem;
 		object-fit: contain;
 		background: #fff0f5;
-		border-radius: 12px;
+		border-radius: 16px;
+	}
+
+	.personaje-info {
+		margin-top: 0.95rem;
+		padding-top: 0.95rem;
+		border-top: 1px solid #f7c8d8;
+	}
+
+	.personaje-meta {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.5rem;
+		flex-wrap: wrap;
+	}
+
+	.personaje-meta .especie {
+		margin-left: 0;
 	}
 
 	.tarjeta h3 {
@@ -227,6 +387,132 @@ const personajes = characters.data.map((personaje) => ({
 		margin: 0.35rem 0 0;
 		color: #6c757d;
 		line-height: 1.45;
+	}
+
+	.seccion-capitulos {
+		padding: 3rem 1rem 4rem;
+		background: #fff0f5;
+		border-top: 1px solid #f7c8d8;
+		scroll-margin-top: 4.5rem;
+	}
+
+	.rejilla-videos {
+		grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+	}
+
+	.tarjeta-video {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.miniatura-contenedor {
+		position: relative;
+		aspect-ratio: 16 / 9;
+		margin-bottom: 0.85rem;
+		border-radius: 10px;
+		overflow: hidden;
+		background: #fde2ec;
+	}
+
+	.miniatura-video,
+	:global(.reproductor-video) {
+		display: block;
+		width: 100%;
+		height: 100%;
+		border: 0;
+		object-fit: cover;
+	}
+
+	:global(.video-cargando) {
+		position: absolute;
+		inset: 0;
+		z-index: 2;
+		display: grid;
+		place-items: center;
+		background: rgba(255, 240, 245, 0.9);
+	}
+
+	.duracion-video {
+		position: absolute;
+		right: 0.5rem;
+		bottom: 0.5rem;
+		padding: 0.15rem 0.45rem;
+		border-radius: 6px;
+		background: rgba(20, 20, 20, 0.82);
+		color: #fff;
+		font-size: 0.75rem;
+		font-weight: 700;
+	}
+
+	.video-meta-superior {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.5rem;
+		flex-wrap: wrap;
+		margin-bottom: 0.45rem;
+	}
+
+	.video-meta-superior .especie {
+		margin-left: 0;
+	}
+
+	.canal-video {
+		color: #6c757d;
+		font-size: 0.78rem;
+		font-weight: 600;
+	}
+
+	.titulo-video {
+		font-size: 1.05rem;
+		line-height: 1.35;
+	}
+
+	.acciones-video {
+		display: flex;
+		align-items: center;
+		gap: 0.65rem;
+		flex-wrap: wrap;
+		margin-top: auto;
+		padding-top: 1rem;
+	}
+
+	.boton-reproducir {
+		padding: 0.45rem 0.85rem;
+		border: 0;
+		border-radius: 999px;
+		background: #d6336c;
+		color: #fff;
+		font-size: 0.82rem;
+		font-weight: 600;
+		cursor: pointer;
+		transition: background-color 0.2s ease;
+	}
+
+	.boton-reproducir:hover:not(:disabled),
+	.boton-reproducir:focus-visible:not(:disabled) {
+		background: #b51f54;
+	}
+
+	.boton-reproducir:disabled {
+		background: #6c757d;
+		cursor: default;
+	}
+
+	.enlace-youtube {
+		padding: 0.42rem 0.85rem;
+		border: 1px solid #f7c8d8;
+		border-radius: 999px;
+		background: #fff0f5;
+		color: #d6336c;
+		font-size: 0.82rem;
+		font-weight: 600;
+		text-decoration: none;
+	}
+
+	.enlace-youtube:hover,
+	.enlace-youtube:focus-visible {
+		background: #ffe0ec;
 	}
 
 	@media (prefers-reduced-motion: reduce) {
